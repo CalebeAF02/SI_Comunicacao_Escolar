@@ -37,9 +37,9 @@
 
 \vspace{1cm}
 
-Versão: 1.0
+Versão: 2.0
 
-Data: 22/11/2026
+Data: 30/11/2026
 
 \vfill
 
@@ -731,10 +731,10 @@ A validação do modelo conceitual busca explicar os relacionamentos mais releva
 Os principais relacionamentos do modelo organizam os perfis, a estrutura acadêmica, a comunicação institucional e o atendimento às demandas da comunidade escolar, com cardinalidades que refletem as regras do domínio:
 
 \begin{itemize}
-    \item \textbf{Perfis, vínculos e permissões:} \textbf{NIVEL\_ACESSO} define as permissões de \textbf{PESSOA} (cada pessoa possui um nível de acesso, enquanto um nível de acesso pode associar-se a várias pessoas). \textbf{PESSOA} especializa-se em \textbf{ALUNO}, \textbf{RESPONSAVEL} e \textbf{FUNCIONARIO} conforme o papel institucional, e o vínculo familiar entre \textbf{ALUNO} e \textbf{RESPONSAVEL} é formalizado por \textbf{PARENTESCO}.
-    \item \textbf{Organização acadêmica e acompanhamento:} \textbf{ALUNO} vincula-se a \textbf{TURMA} por meio de \textbf{ALUNO\_TURMA} (relação muitos-para-muitos associativa), e \textbf{TURMA}, \textbf{DISCIPLINA} e \textbf{FUNCIONARIO} articulam-se em \textbf{OFERTA\_ACADEMICA} (e na orientação de turma), servindo de base para os registros de \textbf{NOTA} e \textbf{FREQUENCIA} vinculados ao aluno e à oferta.
-    \item \textbf{Emissão, autorização, segmentação e envio de avisos:} \textbf{FUNCIONARIO} cria \textbf{AVISO}, que pode exigir moderação em \textbf{AUTORIZACAO\_AVISO} (um aviso pode ter zero, uma ou mais solicitações de autorização ao longo de seu ciclo de revisão, vinculadas a um avaliador). A segmentação do público ocorre por \textbf{AVISO\_SEGMENTACAO}, e a distribuição é registrada em \textbf{ENVIO} (um aviso pode gerar um ou mais envios conforme canais e segmentações).
-    \item \textbf{Engajamento e atendimento:} \textbf{AVISO} e \textbf{PESSOA} associam-se a \textbf{VISUALIZACAO}, \textbf{REACAO\_AVISO} e \textbf{COMENTARIO} para registrar leitura e interação, enquanto \textbf{PESSOA} envia e recebe \textbf{MENSAGEM}, que pode ter registros associados em \textbf{RESPOSTA\_MENSAGEM} para formalizar a devolutiva.
+    \item \textbf{NIVEL\_ACESSO} define as permissões de \textbf{PESSOA} (cada pessoa possui um nível de acesso, enquanto um nível de acesso pode associar-se a várias pessoas). \textbf{PESSOA} especializa-se em \textbf{ALUNO}, \textbf{RESPONSAVEL} e \textbf{FUNCIONARIO} conforme o papel institucional, e o vínculo familiar entre \textbf{ALUNO} e \textbf{RESPONSAVEL} é formalizado por \textbf{PARENTESCO}.
+    \item \textbf{ALUNO} vincula-se a \textbf{TURMA} por meio de \textbf{ALUNO\_TURMA} (relação muitos-para-muitos associativa), e \textbf{TURMA}, \textbf{DISCIPLINA} e \textbf{FUNCIONARIO} articulam-se em \textbf{OFERTA\_ACADEMICA} (e na orientação de turma), servindo de base para os registros de \textbf{NOTA} e \textbf{FREQUENCIA} vinculados ao aluno e à oferta.
+    \item \textbf{FUNCIONARIO} cria \textbf{AVISO}, que pode exigir moderação em \textbf{AUTORIZACAO\_AVISO} (um aviso pode ter zero, uma ou mais solicitações de autorização ao longo de seu ciclo de revisão, vinculadas a um avaliador). A segmentação do público ocorre por \textbf{AVISO\_SEGMENTACAO}, e a distribuição é registrada em \textbf{ENVIO} (um aviso pode gerar um ou mais envios conforme canais e segmentações).
+    \item \textbf{AVISO} e \textbf{PESSOA} associam-se a \textbf{VISUALIZACAO}, \textbf{REACAO\_AVISO} e \textbf{COMENTARIO} para registrar leitura e interação, enquanto \textbf{PESSOA} envia e recebe \textbf{MENSAGEM}, que pode ter registros associados em \textbf{RESPOSTA\_MENSAGEM} para formalizar a devolutiva.
 \end{itemize}
 
 \subsection{Correspondência entre dados, requisitos e processo}
@@ -910,7 +910,7 @@ Cabe distinguir que: \textit{testes planejados} definem casos, entradas e result
 
 \section{Casos e cenários de teste}
 
-O Quadro~\ref{tab:casos-teste} reúne os casos de teste planejados cobrindo integralmente os cenários BDD especificados na Seção de cenários BDD, incorporando de forma complementar os detalhamentos de fluxo, atributos e referências de telas apresentados no resumo de testes (\texttt{T01} a \texttt{T05}).
+O Quadro~\ref{tab:casos-teste} reúne os casos de teste planejados cobrindo os cenários BDD especificados na Seção de cenários BDD.
 
 \begin{longtable}{|p{1.2cm}|p{2.0cm}|p{3.8cm}|p{4.0cm}|p{1.6cm}|p{2.0cm}|}
 \caption{Casos e cenários de teste planejados a partir dos cenários BDD e do slide complementar.} \label{tab:casos-teste} \\
@@ -1025,8 +1025,8 @@ CT48 & RNF05 / BDD24.2 & Estrutura de dados persistida para comunicação e acom
 Este capítulo constitui uma \textbf{especificação de testes planejados} elaborada a partir dos requisitos, histórias de usuário, cenários BDD, protótipos de interface e modelo de dados; \textbf{não houve execução prática nem validação dinâmica sobre um sistema implementado}, de modo que os resultados de execução e evidências empíricas não constam nesta versão do plano.
 
 \begin{itemize}
-    \item \textbf{Pendências de validação organizacional e de regras:} permanecem sujeitas à confirmação formal junto à instituição escolar as categorias que exigem aprovação prévia, as regras de agendamento/expiração no calendário escolar, os canais externos efetivamente integrados e a dinâmica de resposta/réplica em mensagens.
-    \item \textbf{Pendências de implementação e execução:} a realização dos casos de teste \texttt{CT01} a \texttt{CT48} e a coleta de evidências (capturas de tela, registros de log e verificações de banco de dados) ficam condicionadas ao desenvolvimento e à disponibilização do ambiente de teste do sistema.
+    \item \textbf{Na validação organizacional e de regras:} permanecem sujeitas à confirmação formal junto à instituição escolar as categorias que exigem aprovação prévia, as regras de agendamento/expiração no calendário escolar, os canais externos efetivamente integrados e a dinâmica de resposta/réplica em mensagens.
+    \item \textbf{Na implementação e execução:} a realização dos casos de teste \texttt{CT01} a \texttt{CT48} e a coleta de evidências (capturas de tela, registros de log e verificações de banco de dados) ficam condicionadas ao desenvolvimento e à disponibilização do ambiente de teste do sistema.
 \end{itemize}
 
 \chapter{Integração e consistência dos artefatos}
@@ -1043,21 +1043,21 @@ A coerência do projeto é mantida ao conectar cada problema de comunicação es
 \textbf{Problema / necessidade} & \textbf{Etapa BPMN} & \textbf{Requisito} & \textbf{Entidade(s) DER} & \textbf{Protótipo} & \textbf{Teste} \\
 \hline
 \endhead
-Envio estruturado de mensagens particulares pelos responsáveis & Registrar / enviar mensagem & RF01 & \texttt{USUARIO}, \texttt{MENSAGEM}, \texttt{ALUNO}, \texttt{PARENTESCO} & Tela de envio de mensagem & CT01, CT02 \\
+Envio estruturado de mensagens particulares pelos responsáveis & Registrar / enviar mensagem & RF01 & \texttt{PESSOA}, \texttt{RESPONSAVEL}, \texttt{PARENTESCO}, \texttt{ALUNO}, \texttt{MENSAGEM} & Tela de envio de mensagem particular & CT01, CT02 \\
 \hline
-Elaboração e cancelamento de avisos institucionais & Criar / editar aviso & RF02, RF17 & \texttt{AVISO}, \texttt{USUARIO}, \texttt{CATEGORIA\_AVISO} & Tela de criação de aviso & CT03, CT04, CT33, CT34 \\
+Elaboração e cancelamento de avisos institucionais & Criar / editar aviso & RF02, RF17 & \texttt{FUNCIONARIO}, \texttt{PESSOA}, \texttt{AVISO} & Tela de criação de aviso & CT03, CT04, CT33, CT34 \\
 \hline
-Segmentação de público-alvo e escolha de canais de envio & Definir público e canais & RF03, RF04 & \texttt{AVISO}, \texttt{TURMA}, \texttt{PERFIL}, \texttt{CANAL} & Tela de criação de aviso & CT05--CT08 \\
+Segmentação de público-alvo e escolha de canais de envio & Definir público e canais & RF03, RF04 & \texttt{AVISO}, \texttt{AVISO\_SEGMENTACAO}, \texttt{ENVIO}, \texttt{TURMA} & Tela de criação de aviso & CT05--CT08 \\
 \hline
-Triagem e direcionamento de mensagens recebidas & Triar e encaminhar mensagem & RF05 & \texttt{MENSAGEM}, \texttt{SETOR}, \texttt{USUARIO} & Tela de triagem de mensagens & CT09, CT10 \\
+Triagem e direcionamento de mensagens recebidas & Triar e encaminhar mensagem & RF05 & \texttt{MENSAGEM}, \texttt{PESSOA}, \texttt{FUNCIONARIO}, \texttt{NIVEL\_ACESSO} & Tela de triagem de mensagens & CT09, CT10 \\
 \hline
-Autorização prévia, justificativa de recusa e notificação & Avaliar e autorizar aviso & RF06--RF10, RF15 & \texttt{AVISO}, \texttt{AVALIACAO\_AVISO}, \texttt{USUARIO} & Tela de autorização de aviso & CT11--CT20, CT29, CT30 \\
+Autorização prévia, justificativa de recusa e notificação & Avaliar e autorizar aviso & RF06--RF10, RF15 & \texttt{AVISO}, \texttt{AUTORIZACAO\_AVISO}, \texttt{FUNCIONARIO}, \texttt{PESSOA} & Tela de avaliação de avisos & CT11--CT20, CT29, CT30 \\
 \hline
-Atendimento, devolução e resposta de mensagens & Analisar, devolver ou responder & RF11--RF14, RF18 & \texttt{MENSAGEM}, \texttt{RESPOSTA\_MENSAGEM}, \texttt{SETOR} & Tela de resposta de mensagem & CT21--CT28, CT35, CT36 \\
+Atendimento, devolução e resposta de mensagens & Analisar, devolver ou responder & RF11--RF14, RF18 & \texttt{MENSAGEM}, \texttt{RESPOSTA\_MENSAGEM}, \texttt{PESSOA}, \texttt{FUNCIONARIO} & Tela de resposta de mensagem & CT21--CT28, CT35, CT36 \\
 \hline
-Publicação e consulta segmentada no mural de avisos & Publicar e exibir no mural & RF16, RF19 & \texttt{AVISO}, \texttt{VISUALIZACAO}, \texttt{USUARIO} & Mural de avisos & CT31, CT32, CT37, CT38 \\
+Publicação e consulta segmentada no mural de avisos & Publicar e exibir no mural & RF16, RF19 & \texttt{AVISO}, \texttt{AVISO\_SEGMENTACAO}, \texttt{ENVIO}, \texttt{VISUALIZACAO}, \texttt{REACAO\_AVISO}, \texttt{COMENTARIO}, \texttt{PESSOA} & Mural de avisos & CT31, CT32, CT37, CT38 \\
 \hline
-Usabilidade móvel, permissões, auditoria, vigência e privacidade & Regras transversais do processo & RNF01--RNF05 & \texttt{USUARIO}, \texttt{NIVEL\_ACESSO}, \texttt{ALUNO\_TURMA}, \texttt{OFERTA\_ACADEMICA} & \texttt{Slide1.PNG} a \texttt{Slide7.PNG} & CT39--CT48 \\
+Usabilidade móvel, permissões, auditoria, vigência e privacidade & Regras transversais do processo & RNF01--RNF05 & \texttt{PESSOA}, \texttt{NIVEL\_ACESSO}, \texttt{PARENTESCO}, \texttt{ALUNO\_TURMA}, \texttt{OFERTA\_ACADEMICA} & \texttt{Slide1.PNG} a \texttt{Slide7.PNG} & CT39--CT48 \\
 \hline
 \end{longtable}
 
@@ -1066,18 +1066,20 @@ Usabilidade móvel, permissões, auditoria, vigência e privacidade & Regras tra
 As revisões entre as entregas anteriores correlacionam-se com os artefatos nos seguintes pontos:
 
 \begin{itemize}
-    \item \textbf{Alinhamento entre BPMN, requisitos e modelo de dados:} etapas de triagem, devolução, autorização prévia, recusa com justificativa e publicação foram padronizadas entre o fluxo \textit{TO-BE}, os requisitos funcionais e as entidades/atributos do MER/DER.
-    \item \textbf{Controle de acesso e vínculos institucionais:} refinamento das permissões por perfil e vínculo acadêmico/familiar (\texttt{NIVEL\_ACESSO}, \texttt{PARENTESCO}, \texttt{ALUNO\_TURMA}, \texttt{OFERTA\_ACADEMICA} e sinalizadores de permissão), evitando acessos indevidos a avisos ou dados escolares.
-    \item \textbf{Coerência entre protótipos e cenários de teste:} conferência dos fluxos e campos das telas com os cenários BDD e casos de teste (\texttt{CT01} a \texttt{CT48}), mantendo explícito o caráter planejado dos testes nesta fase de concepção.
+    \item As etapas de triagem, devolução, autorização prévia, recusa com justificativa e publicação foram padronizadas entre o fluxo \textit{TO-BE}, os requisitos funcionais e as entidades/atributos do MER/DER.
+    \item Há um refinamento das permissões por perfil e vínculo acadêmico/familiar (\texttt{NIVEL\_ACESSO}, \texttt{PARENTESCO}, \texttt{ALUNO\_TURMA}, \texttt{OFERTA\_ACADEMICA} e sinalizadores de permissão), evitando acessos indevidos a avisos ou dados escolares.
+    \item Há conferência dos fluxos e campos das telas com os cenários BDD e casos de teste (\texttt{CT01} a \texttt{CT48}), mantendo explícito o caráter planejado dos testes nesta fase de concepção.
 \end{itemize}
 
 \chapter{Planejamento e responsabilidades}
 
+Todos os integrantes do grupo participaram de forma colaborativa de todas as etapas do projeto, contribuindo com discussões, revisões e alinhamentos ao longo do desenvolvimento. Ao mesmo tempo, para organizar o trabalho e assegurar a entrega dos artefatos, determinadas atividades e frentes técnicas tiveram responsáveis diretos, conforme detalhado nas tabelas da sequência.
+
 \section{Etapas e situação atual}
 
-O planejamento busca consolidar as etapas desenvolvidas ao longo do projeto, a distribuição de responsabilidades entre os integrantes do grupo, o estado atual de cada artefato e os próximos passos necessários para o encerramento da concepção ou eventual evolução para implementação.
+O planejamento consolida as macroetapas desenvolvidas ao longo do projeto, a distribuição de responsabilidades entre os integrantes do grupo, a situação atual de cada artefato no relatório e as pendências ou próximos passos necessários para o encerramento da fase de concepção e eventual evolução futura para implementação.
 
-\begin{longtable}{|p{3.6cm}|p{3.4cm}|p{2.4cm}|p{5.2cm}|}
+\begin{longtable}{|p{3.6cm}|p{2.8cm}|p{2.4cm}|p{5.8cm}|}
 \caption{Etapas do projeto, responsáveis, situação atual e pendências ou próximos passos.} \label{tab:etapas-situacao} \\
 \hline
 \textbf{Atividade / artefato} & \textbf{Responsável(is)} & \textbf{Situação} & \textbf{Pendência ou próximo passo} \\
@@ -1087,27 +1089,29 @@ O planejamento busca consolidar as etapas desenvolvidas ao longo do projeto, a d
 \textbf{Atividade / artefato} & \textbf{Responsável(is)} & \textbf{Situação} & \textbf{Pendência ou próximo passo} \\
 \hline
 \endhead
-Introdução, escopo e visão geral (Capítulos 1 e 2) & Calebe Alves Freitas, Leonardo Nehrer Sequeira, Luan Silveira Alves de Moura, Maira Silva de Arruda & Elaborado & Revisão final conjunta de coerência textual e limites do escopo. \\
+Introdução, escopo, visão geral e stakeholders (Capítulos 1 e 2) & Luan, Maira & Concluído & Manter alinhamento dos limites de escopo e das regras institucionais pendentes de validação com a escola. \\
 \hline
-Contexto organizacional e análise de processos AS-IS / TO-BE (Capítulos 3 e 4) & Calebe Alves Freitas, Leonardo Nehrer Sequeira, Luan Silveira Alves de Moura, Maira Silva de Arruda & Elaborado & Confirmar regras institucionais pendentes (moderação, canais e calendário) com a escola. \\
+Visão sistêmica, articulação PPDT e ciclo Dado--Decisão (Capítulo 3) & Maira, Leonardo & Concluído & Validar na prática escolar os indicadores de acompanhamento e políticas de comunicação institucional. \\
 \hline
-Especificação de requisitos, histórias de usuário e cenários BDD (Capítulo 5) & Calebe Alves Freitas, Leonardo Nehrer Sequeira, Luan Silveira Alves de Moura, Maira Silva de Arruda & Elaborado & Validar com stakeholders as dúvidas de regra de negócio identificadas na rastreabilidade. \\
+Análise de processos AS-IS e TO-BE em BPMN (Capítulo 4) & Luan, Maíra & Concluído & Confirmar com a escola as categorias de avisos sujeitas à moderação prévia e os canais externos integrados. \\
 \hline
-Modelagem conceitual MER, DER e validação do modelo (Capítulo 6) & Luan Silveira Alves de Moura e equipe & Em revisão & Confirmar notação gráfica/cardinalidades e atualizar imagem do DER conforme ajustes acordados. \\
+Especificação de requisitos (RF01--RF19, RNF01--RNF05), histórias de usuário e cenários BDD (Capítulo 5) & Leonardo, Maíra & Concluído & Validar junto aos stakeholders as regras de negócio e critérios de vigência no calendário escolar. \\
 \hline
-Concepção da solução e protótipos de interface \texttt{Slide1.PNG}--\texttt{Slide7.PNG} (Capítulo 7) & Luan Silveira Alves de Moura e equipe & Elaborado & Conferir enquadramento visual das telas e ajustar legendas/referências após compilação final. \\
+Modelagem conceitual MER, DER e validação do modelo (Capítulo 6) & Calebe & Concluído & Manter coerência com o modelo lógico/relacional e validar com a escola as regras de negócio pendentes. \\
 \hline
-Estratégia e casos de teste planejados \texttt{CT01}--\texttt{CT48} (Capítulo 8) & Equipe do projeto & Planejado & Executar testes apenas em etapa futura, após implementação do sistema. \\
+Concepção da solução, protótipos de interface e privacidade/LGPD (Capítulo 7) & Luan, Leonardo & Concluído & Conferir enquadramento visual das telas após a compilação final do documento. \\
 \hline
-Integração e consistência dos artefatos (Capítulo 9) & Equipe do projeto & Elaborado & Revisar nomes exatos de entidades/tabelas após fechamento do DER e revisar demais capítulos finais (10 a 12). \\
+Estratégia e casos de teste planejados \texttt{CT01}--\texttt{CT48} (Capítulo 8) & Calebe & Planejado & Executar os testes em etapa futura, após o desenvolvimento e disponibilização do ambiente de teste do sistema. \\
+\hline
+Integração e consistência dos artefatos (Capítulo 9) & Luan, Calebe & Concluído & Preservar a rastreabilidade cruzada caso ocorram ajustes futuros nos requisitos, modelo de dados ou protótipos. \\
 \hline
 \end{longtable}
 
 \section{Contribuições individuais}
 
-As contribuições individuais registradas a seguir refletem entregas e responsabilidades específicas de cada integrante do projeto, para além da autoria coletiva do documento e da participação em apresentações.
+As contribuições registradas na Tabela~\ref{tab:contribuicoes-individuais} apresentam as entregas assumidas pelos integrantes na elaboração dos artefatos, na redação do documento e na estruturação da apresentação do projeto:
 
-\begin{longtable}{|p{3.2cm}|p{4.0cm}|p{4.0cm}|p{3.4cm}|}
+\begin{longtable}{|p{2.2cm}|p{4.3cm}|p{4.3cm}|p{3.8cm}|}
 \caption{Registro de contribuições individuais, artefatos produzidos e pendências assumidas por integrante.} \label{tab:contribuicoes-individuais} \\
 \hline
 \textbf{Integrante} & \textbf{Atividades realizadas} & \textbf{Artefatos / evidências produzidos} & \textbf{Pendências assumidas} \\
@@ -1117,20 +1121,54 @@ As contribuições individuais registradas a seguir refletem entregas e responsa
 \textbf{Integrante} & \textbf{Atividades realizadas} & \textbf{Artefatos / evidências produzidos} & \textbf{Pendências assumidas} \\
 \hline
 \endhead
-Calebe Alves Freitas & Participação na estruturação de requisitos, regras de fluxo e revisão de artefatos do projeto. & Contribuições na matriz de requisitos, histórias de usuário, cenários BDD e revisão textual. & Conferir alinhamento final dos fluxos de comunicação com os requisitos priorizados. \\
+Luan & Levantamento de contexto, problema, objetivos e stakeholders (Capítulos 1 e 2); modelagem dos processos AS-IS e TO-BE em BPMN (Capítulo 4); design dos wireframes \textit{mobile-first} (Capítulo 7); revisão da integração dos artefatos (Capítulo 9); consolidação do relatório em \LaTeX\ e preparação dos slides 4--7, 10, 11 e 20. & Capítulos 1, 2 e 4; diagramas BPMN (\texttt{diagram\_as\_is.png} e \texttt{diagrama\_processo\_v3.png}); 7 protótipos de tela (\texttt{Slide1.PNG}--\texttt{Slide7.PNG}); Tabela~\ref{tab:integracao-artefatos} revisada; código-fonte \texttt{.tex} consolidado. & Realizar a apresentação dos blocos de contexto, processos e wireframes. \\
 \hline
-Leonardo Nehrer Sequeira & Apoio na definição de cenários, organização de artefatos e síntese de apresentação/testes. & Síntese de casos de teste/apresentação e apoio na revisão dos capítulos. & Validar consistência dos cenários de teste com eventuais ajustes finais no relatório. \\
+Maíra & Levantamento inicial e definição de escopo e stakeholders (Capítulos 1 e 2); estruturação da visão sistêmica e articulação sociotécnica (Capítulo 3); apoio à análise dos fluxos BPMN (Capítulo 4) e à especificação de requisitos e cenários BDD (Capítulo 5); preparação dos slides 1--3, 8, 22 e 23. & Capítulos 1 e 2; Seções 3.1 e 3.2 (Tabela~\ref{tab:ppdt}); colaboração nos Capítulos 4 e 5; síntese da evolução das entregas e quadro de resultados esperados/limitações da apresentação. & Conduzir a abertura e o encerramento da apresentação do grupo. \\
 \hline
-Luan Silveira Alves de Moura & Consolidação do relatório em \LaTeX, modelagem conceitual (MER/DER e validação), concepção da solução e prototipação (\texttt{Slide1.PNG}--\texttt{Slide7.PNG}), verificação e testes planejados (\texttt{CT01}--\texttt{CT48}), integração de artefatos e planejamento. & Documento \texttt{.tex} consolidado, seções de modelagem/validação, protótipos de tela, capítulos de testes, integração e planejamento. & Atualizar imagem final do DER após confirmação em aula e revisar capítulos finais (10 a 12). \\
+Leonardo & Elaboração do ciclo Dado--Informação--Conhecimento--Decisão (Capítulo 3); especificação dos 19 requisitos funcionais e 5 não funcionais, histórias de usuário e cenários BDD (Capítulo 5); definição das diretrizes de privacidade, controle de acesso e LGPD (Capítulo 7); preparação dos slides 9 e 12--16. & Seção 3.3 (Quadro~\ref{tab:dicd}), Capítulo 5 completo (Quadros~\ref{tab:requisitos-funcionais}, \ref{tab:historias-usuario} e \ref{tab:cenarios-bdd}) e Seção 7.3 (Privacidade, segurança e qualidade). & Apresentar os blocos de dados/decisão, requisitos, cenários BDD e segurança na apresentação do grupo. \\
 \hline
-Maira Silva de Arruda & Colaboração na análise de processos, requisitos e revisão de consistência documental. & Contribuições em requisitos, histórias de usuário/BDD e revisão de quadros e textos. & Revisar pontos de confirmação de regras institucionais junto à equipe. \\
+Calebe & Modelagem conceitual e lógica de dados em MER, DER e Modelo Relacional (Capítulo 6); especificação dos casos de teste planejados \texttt{CT01}--\texttt{CT48} (Capítulo 8); revisão da integração entre entidades do DER e demais artefatos (Capítulo 9); preparação dos slides 17--19, 21, 24 e 25. & Capítulo 6 concluído (Quadro~\ref{tab:mer-entidades}, \texttt{DER.xml} e Quadro~\ref{tab:correspondencia-mer}), Capítulo 8 (Quadro~\ref{tab:casos-teste}), MR em PlantUML e apoio na Tabela~\ref{tab:integracao-artefatos}. & Apresentar modelagem de dados, casos de teste e ferramentas na apresentação, além da execução futura dos testes após implementação do sistema. \\
 \hline
 \end{longtable}
 
 \chapter{Considerações finais}
 
-\chapter{Referências}
+A ideia do \textbf{Quadro digital de avisos} surgiu para resolver um problema bem comum nas escolas de ensino básico, que é organizar os recados espalhados em grupos de mensagens, murais físicos e avisos passados de boca em boca, que muitas vezes se perdem ou demoram a chegar. A proposta reúne a gestão desses avisos em um lugar apropriado para facilitar o envio de avisos, o acompanhamento da vida escolar e a troca de mensagens entre a escola, os alunos e os responsáveis.
 
-\chapter{Anexos}
+Para que o sistema funcione bem, o projeto combina organização e cuidado na hora de selecionar o público desejado. Separar os avisos por público, respeitar prazos e calendário escolar, ter aprovação quando necessário e limitar o acesso conforme o perfil de cada pessoa ajuda a evitar excesso de notificações e a proteger os dados da comunidade escolar, sem mexer na rotina interna da secretaria ou das aulas.
+
+Até aqui, o projeto estruturou a base da solução — fluxos, requisitos, dados e telas — deixando para a realidade de cada escola apenas ajustes pontuais, como quais avisos precisam de aprovação prévia, quais canais externos serão ligados e como o atendimento vai funcionar no dia a dia. Com as próximas etapas de desenvolvimento e testes, a proposta tem potencial para deixar a comunicação da escola mais simples, clara e próxima das famílias.
+
+\begin{thebibliography}{99}
+
+\bibitem{omg2013}
+OBJECT MANAGEMENT GROUP (OMG). \textit{Business Process Model and Notation (BPMN)}, Version 2.0.2. Needham: OMG, 2013. Disponível em: \url{https://www.omg.org/spec/BPMN/2.0.2}. Acesso em: 30 nov. 2026.
+
+\bibitem{sommerville2019}
+SOMMERVILLE, Ian. \textit{Engenharia de software}. 10. ed. São Paulo: Pearson, 2019.
+
+\bibitem{chen1976}
+CHEN, Peter Pin-Shan. The entity-relationship model---toward a unified view of data. \textit{ACM Transactions on Database Systems (TODS)}, v. 1, n. 1, p. 9--36, 1976.
+
+\bibitem{lgpd2018}
+BRASIL. \textit{Lei nº 13.709, de 14 de agosto de 2018}. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018. Disponível em: \url{https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm}. Acesso em: 30 nov. 2026.
+
+\bibitem{plantuml}
+PLANTUML. \textit{PlantUML Open-Source Tool}. Disponível em: \url{https://plantuml.com/}. Acesso em: 30 nov. 2026.
+
+\end{thebibliography}
+
+\chapter*{Anexos}
+
+Este anexo reúne os links de acesso externo para visualização em alta resolução dos diagramas de processos e de modelagem de dados elaborados ao longo do projeto, complementando as figuras incorporadas no corpo do relatório.
+
+\section{Diagramas em alta resolução}
+
+\begin{itemize}
+    \item \textbf{Processo AS-IS (BPMN):} \url{https://drive.google.com/file/d/1-UuR5ZRIg0xbxW0WPMZH77EJXYYX93k_/view?usp=sharing}
+    \item \textbf{Processo TO-BE (BPMN):} \url{https://drive.google.com/file/d/1KR9rAoUygN9lerVT8X6fNb-_8qVlYGeu/view?usp=sharing}
+    \item \textbf{Modelo de Entidades e Relacionamentos (MER):} \url{https://drive.google.com/file/d/1IckLiq7yfATXnGvNVehWgDh_-1wSz59Q/view?usp=sharing}
+    \item \textbf{Diagrama de Entidades e Relacionamentos (DER):} \url{https://drive.google.com/file/d/10mLqAQ48HrfIMoWqpL8dwBgamfvij7GD/view?usp=sharing}
+\end{itemize}
 
 \end{document}

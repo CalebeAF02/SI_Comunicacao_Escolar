@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.11.17)  26 NOV 2026 22:02
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.11.17)  30 NOV 2026 22:43
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -942,7 +942,7 @@ Overfull \hbox (10.1658pt too wide) in alignment at lines 255--264
 
 [13] [14] [15]
 Cap\'{\i }tulo 4.
-<../../assets/diagram_as_is.png, id=375, 939.51pt x 316.3017pt>
+<../../assets/diagram_as_is.png, id=370, 939.51pt x 316.3017pt>
 File: ../../assets/diagram_as_is.png Graphic file (type png)
 <use ../../assets/diagram_as_is.png>
 Package pdftex.def Info: ../../assets/diagram_as_is.png  used on input line 276.
@@ -1215,7 +1215,7 @@ Overfull \hbox (15.85669pt too wide) in alignment at lines 303--312
  []
 
 [17] [18]
-<../../assets/diagrama_processo_v3.png, id=396, 936.6192pt x 828.2142pt>
+<../../assets/diagrama_processo_v3.png, id=391, 936.6192pt x 828.2142pt>
 File: ../../assets/diagrama_processo_v3.png Graphic file (type png)
 <use ../../assets/diagrama_processo_v3.png>
 Package pdftex.def Info: ../../assets/diagrama_processo_v3.png  used on input line 320.
@@ -5082,7 +5082,7 @@ Overfull \hbox (10.16623pt too wide) in alignment at lines 628--671
 
 LaTeX Warning: Reference `sec:mer' on page 43 undefined on input line 707.
 
-<../../assets/der.png, id=510, 1081.79156pt x 515.67656pt>
+<../../assets/der.png, id=505, 1081.79156pt x 515.67656pt>
 File: ../../assets/der.png Graphic file (type png)
 <use ../../assets/der.png>
 Package pdftex.def Info: ../../assets/der.png  used on input line 711.
@@ -5098,13 +5098,18 @@ pdfTeX warning (ext4): destination with the same identifier (name{figure.6.1}) h
                                                   \__shipout_drop_firstpage_...
 l.728 
        <../../assets/der.png (PNG copy)>]
-Overfull \hbox (25.02039pt too wide) in paragraph at lines 735--736
-\T1/cmr/m/n/12 por meio de \T1/cmr/bx/n/12 ALUNO_TURMA \T1/cmr/m/n/12 (re-la-ção muitos-para-muitos as-so-ci-a-tiva), e \T1/cmr/bx/n/12 TURMA\T1/cmr/m/n/12 ,
+Overfull \hbox (0.896pt too wide) in paragraph at lines 735--736
+[]\T1/cmr/bx/n/12 ALUNO \T1/cmr/m/n/12 vincula-se a \T1/cmr/bx/n/12 TURMA \T1/cmr/m/n/12 por meio de \T1/cmr/bx/n/12 ALUNO_TURMA \T1/cmr/m/n/12 (re-la-ção muitos-
  []
 
 
-Overfull \hbox (3.26892pt too wide) in paragraph at lines 735--736
-\T1/cmr/bx/n/12 DIS-CI-PLINA \T1/cmr/m/n/12 e \T1/cmr/bx/n/12 FUN-CI-O-NA-RIO \T1/cmr/m/n/12 articulam-se em \T1/cmr/bx/n/12 OFERTA_ACADEMICA
+Overfull \hbox (16.95573pt too wide) in paragraph at lines 735--736
+\T1/cmr/m/n/12 para-muitos as-so-ci-a-tiva), e \T1/cmr/bx/n/12 TURMA\T1/cmr/m/n/12 , \T1/cmr/bx/n/12 DIS-CI-PLINA \T1/cmr/m/n/12 e \T1/cmr/bx/n/12 FUN-CI-O-NA-RIO \T1/cmr/m/n/12 articulam-
+ []
+
+
+Overfull \hbox (34.67076pt too wide) in paragraph at lines 737--738
+\T1/cmr/m/n/12 cebe \T1/cmr/bx/n/12 MEN-SA-GEM\T1/cmr/m/n/12 , que pode ter re-gis-tros as-so-ci-a-dos em \T1/cmr/bx/n/12 RES-POSTA_MENSAGEM
  []
 
 
@@ -5526,18 +5531,18 @@ Overfull \hbox (4.47534pt too wide) in alignment at lines 820--835
  [] [] [] [] 
  []
 
-<../../assets/telas/Slide1.PNG, id=550, 406.51875pt x 722.7pt>
+<../../assets/telas/Slide1.PNG, id=545, 406.51875pt x 722.7pt>
 File: ../../assets/telas/Slide1.PNG Graphic file (type png)
 <use ../../assets/telas/Slide1.PNG>
 Package pdftex.def Info: ../../assets/telas/Slide1.PNG  used on input line 839.
 (pdftex.def)             Requested size: 138.3634pt x 245.97836pt.
 [49]
-<../../assets/telas/Slide2.PNG, id=563, 406.51875pt x 722.7pt>
+<../../assets/telas/Slide2.PNG, id=558, 406.51875pt x 722.7pt>
 File: ../../assets/telas/Slide2.PNG Graphic file (type png)
 <use ../../assets/telas/Slide2.PNG>
 Package pdftex.def Info: ../../assets/telas/Slide2.PNG  used on input line 846.
 (pdftex.def)             Requested size: 138.3634pt x 245.97836pt.
-<../../assets/telas/Slide3.PNG, id=564, 406.51875pt x 722.7pt>
+<../../assets/telas/Slide3.PNG, id=559, 406.51875pt x 722.7pt>
 File: ../../assets/telas/Slide3.PNG Graphic file (type png)
 <use ../../assets/telas/Slide3.PNG>
 Package pdftex.def Info: ../../assets/telas/Slide3.PNG  used on input line 853.
@@ -5553,12 +5558,12 @@ pdfTeX warning (ext4): destination with the same identifier (name{figure.7.2}) h
                                                   \__shipout_drop_firstpage_...
 l.857 
        <../../assets/telas/Slide1.PNG> <../../assets/telas/Slide2.PNG>]
-<../../assets/telas/Slide4.PNG, id=571, 406.51875pt x 722.7pt>
+<../../assets/telas/Slide4.PNG, id=566, 406.51875pt x 722.7pt>
 File: ../../assets/telas/Slide4.PNG Graphic file (type png)
 <use ../../assets/telas/Slide4.PNG>
 Package pdftex.def Info: ../../assets/telas/Slide4.PNG  used on input line 860.
 (pdftex.def)             Requested size: 138.3634pt x 245.97836pt.
-<../../assets/telas/Slide5.PNG, id=572, 406.51875pt x 722.7pt>
+<../../assets/telas/Slide5.PNG, id=567, 406.51875pt x 722.7pt>
 File: ../../assets/telas/Slide5.PNG Graphic file (type png)
 <use ../../assets/telas/Slide5.PNG>
 Package pdftex.def Info: ../../assets/telas/Slide5.PNG  used on input line 867.
@@ -5574,12 +5579,12 @@ pdfTeX warning (ext4): destination with the same identifier (name{figure.7.4}) h
                                                   \__shipout_drop_firstpage_...
 l.871 
        <../../assets/telas/Slide3.PNG> <../../assets/telas/Slide4.PNG>]
-<../../assets/telas/Slide6.PNG, id=579, 406.51875pt x 722.7pt>
+<../../assets/telas/Slide6.PNG, id=574, 406.51875pt x 722.7pt>
 File: ../../assets/telas/Slide6.PNG Graphic file (type png)
 <use ../../assets/telas/Slide6.PNG>
 Package pdftex.def Info: ../../assets/telas/Slide6.PNG  used on input line 874.
 (pdftex.def)             Requested size: 138.3634pt x 245.97836pt.
-<../../assets/telas/Slide7.PNG, id=580, 406.51875pt x 722.7pt>
+<../../assets/telas/Slide7.PNG, id=575, 406.51875pt x 722.7pt>
 File: ../../assets/telas/Slide7.PNG Graphic file (type png)
 <use ../../assets/telas/Slide7.PNG>
 Package pdftex.def Info: ../../assets/telas/Slide7.PNG  used on input line 881.
@@ -6977,12 +6982,12 @@ Underfull \hbox (badness 1424) in paragraph at lines 1046--1046
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1046--1046
-[]|\T1/cmtt/m/n/12 USUARIO\T1/cmr/m/n/12 ,
+[]|\T1/cmtt/m/n/12 PESSOA\T1/cmr/m/n/12 ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1046--1046
-\T1/cmtt/m/n/12 MENSAGEM\T1/cmr/m/n/12 ,
+\T1/cmtt/m/n/12 PARENTESCO\T1/cmr/m/n/12 ,
  []
 
 
@@ -7017,17 +7022,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
-[]|\T1/cmtt/m/n/12 AVISO\T1/cmr/m/n/12 ,
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
-\T1/cmtt/m/n/12 USUARIO\T1/cmr/m/n/12 ,
- []
-
-
-Overfull \hbox (21.4705pt too wide) in paragraph at lines 1048--1048
-\T1/cmtt/m/n/12 CATEGORIA_AVISO| 
+\T1/cmtt/m/n/12 PESSOA\T1/cmr/m/n/12 ,
  []
 
 
@@ -7072,7 +7067,12 @@ Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
-\T1/cmtt/m/n/12 PERFIL\T1/cmr/m/n/12 ,
+[]|\T1/cmtt/m/n/12 AVISO\T1/cmr/m/n/12 ,
+ []
+
+
+Overfull \hbox (37.08057pt too wide) in paragraph at lines 1050--1050
+\T1/cmtt/m/n/12 AVISO_SEGMENTACAO\T1/cmr/m/n/12 ,
  []
 
 
@@ -7092,7 +7092,12 @@ Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
-\T1/cmtt/m/n/12 SETOR\T1/cmr/m/n/12 ,
+\T1/cmtt/m/n/12 PESSOA\T1/cmr/m/n/12 ,
+ []
+
+
+Overfull \hbox (2.95003pt too wide) in paragraph at lines 1052--1052
+\T1/cmtt/m/n/12 NIVEL_ACESSO| 
  []
 
 
@@ -7136,8 +7141,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1054--1054
  []
 
 
-Overfull \hbox (24.73358pt too wide) in paragraph at lines 1054--1054
-\T1/cmtt/m/n/12 AVALIACAO_AVISO\T1/cmr/m/n/12 ,
+Overfull \hbox (37.08057pt too wide) in paragraph at lines 1054--1054
+\T1/cmtt/m/n/12 AUTORIZACAO_AVISO\T1/cmr/m/n/12 ,
  []
 
 
@@ -7198,6 +7203,11 @@ Underfull \hbox (badness 10000) in paragraph at lines 1056--1056
 
 Overfull \hbox (37.08057pt too wide) in paragraph at lines 1056--1056
 \T1/cmtt/m/n/12 RESPOSTA_MENSAGEM\T1/cmr/m/n/12 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1056--1056
+\T1/cmtt/m/n/12 PESSOA\T1/cmr/m/n/12 ,
  []
 
 
@@ -7266,8 +7276,28 @@ Underfull \hbox (badness 10000) in paragraph at lines 1058--1058
  []
 
 
+Overfull \hbox (37.08057pt too wide) in paragraph at lines 1058--1058
+\T1/cmtt/m/n/12 AVISO_SEGMENTACAO\T1/cmr/m/n/12 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1058--1058
+\T1/cmtt/m/n/12 ENVIO\T1/cmr/m/n/12 ,
+ []
+
+
 Overfull \hbox (6.2131pt too wide) in paragraph at lines 1058--1058
 \T1/cmtt/m/n/12 VISUALIZACAO\T1/cmr/m/n/12 ,
+ []
+
+
+Overfull \hbox (6.2131pt too wide) in paragraph at lines 1058--1058
+\T1/cmtt/m/n/12 REACAO_AVISO\T1/cmr/m/n/12 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1058--1058
+\T1/cmtt/m/n/12 COMENTARIO\T1/cmr/m/n/12 ,
  []
 
 
@@ -7332,12 +7362,17 @@ Underfull \hbox (badness 10000) in paragraph at lines 1060--1060
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1060--1060
-[]|\T1/cmtt/m/n/12 USUARIO\T1/cmr/m/n/12 ,
+[]|\T1/cmtt/m/n/12 PESSOA\T1/cmr/m/n/12 ,
  []
 
 
 Overfull \hbox (6.2131pt too wide) in paragraph at lines 1060--1060
 \T1/cmtt/m/n/12 NIVEL_ACESSO\T1/cmr/m/n/12 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1060--1060
+\T1/cmtt/m/n/12 PARENTESCO\T1/cmr/m/n/12 ,
  []
 
 
@@ -7367,381 +7402,357 @@ Overfull \hbox (6.51346pt too wide) in alignment at lines 1045--1062
 
 [63
 
-] [64]
+]
+Overfull \hbox (29.59846pt too wide) in paragraph at lines 1070--1071
+[]\T1/cmr/m/n/12 Há um re-fi-na-mento das per-mis-sões por per-fil e vín-culo aca-dê-mico/familiar (\T1/cmtt/m/n/12 NIVEL_ACESSO\T1/cmr/m/n/12 ,
+ []
+
+[64]
 Cap\'{\i }tulo 10.
 
-Underfull \hbox (badness 4913) in paragraph at lines 1083--1084
-[]|\T1/cmr/bx/n/12 Pendência ou pró-ximo
+Overfull \hbox (11.73624pt too wide) in paragraph at lines 1085--1085
+[]|\T1/cmr/bx/n/12 Responsável(is)| 
  []
 
 
-Overfull \hbox (10.1658pt too wide) in alignment at lines 1080--1085
+Overfull \hbox (10.16624pt too wide) in alignment at lines 1082--1087
  [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 4913) in paragraph at lines 1087--1088
-[]|\T1/cmr/bx/n/12 Pendência ou pró-ximo
+Overfull \hbox (11.73624pt too wide) in paragraph at lines 1089--1089
+[]|\T1/cmr/bx/n/12 Responsável(is)| 
  []
 
 
-Overfull \hbox (10.1658pt too wide) in alignment at lines 1085--1089
+Overfull \hbox (10.16624pt too wide) in alignment at lines 1087--1091
  [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 1314) in paragraph at lines 1090--1090
-[]|\T1/cmr/m/n/12 Introdução, es-copo
+Underfull \hbox (badness 1953) in paragraph at lines 1092--1092
+\T1/cmr/m/n/12 vi-são ge-ral e sta-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1090--1090
-[]|\T1/cmr/m/n/12 Calebe Al-ves
+Underfull \hbox (badness 4726) in paragraph at lines 1092--1092
+\T1/cmr/m/n/12 kehol-ders (Ca-pí-tu-
  []
 
 
-Underfull \hbox (badness 2277) in paragraph at lines 1090--1090
-\T1/cmr/m/n/12 Frei-tas, Le-o-nardo
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1090--1090
-\T1/cmr/m/n/12 Neh-rer Se-queira,
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1090--1090
-\T1/cmr/m/n/12 Luan Sil-veira
- []
-
-
-Underfull \hbox (badness 3240) in paragraph at lines 1090--1090
-\T1/cmr/m/n/12 Al-ves de Moura,
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1090--1090
-\T1/cmr/m/n/12 Maira Silva de
- []
-
-
-Underfull \hbox (badness 1242) in paragraph at lines 1092--1092
-[]|\T1/cmr/m/n/12 Contexto or-ga-ni-za-
- []
-
-
-Underfull \hbox (badness 2343) in paragraph at lines 1092--1092
-\T1/cmr/m/n/12 pro-ces-sos AS-IS /
- []
-
-
-Underfull \hbox (badness 4752) in paragraph at lines 1092--1092
-\T1/cmr/m/n/12 TO-BE (Ca-pí-tu-los
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1092--1092
-[]|\T1/cmr/m/n/12 Calebe Al-ves
- []
-
-
-Underfull \hbox (badness 2277) in paragraph at lines 1092--1092
-\T1/cmr/m/n/12 Frei-tas, Le-o-nardo
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1092--1092
-\T1/cmr/m/n/12 Neh-rer Se-queira,
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1092--1092
-\T1/cmr/m/n/12 Luan Sil-veira
- []
-
-
-Underfull \hbox (badness 3240) in paragraph at lines 1092--1092
-\T1/cmr/m/n/12 Al-ves de Moura,
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1092--1092
-\T1/cmr/m/n/12 Maira Silva de
+Underfull \hbox (badness 1796) in paragraph at lines 1094--1094
+\T1/cmr/m/n/12 ti-cu-la-ção PPDT e
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1094--1094
+[]|\T1/cmr/m/n/12 Maira, Le-o-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1098--1098
 []|\T1/cmr/m/n/12 Especificação de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1094--1094
-[]|\T1/cmr/m/n/12 Calebe Al-ves
+Underfull \hbox (badness 10000) in paragraph at lines 1098--1098
+\T1/cmr/m/n/12 re-qui-si-tos (RF01--
  []
 
 
-Underfull \hbox (badness 2277) in paragraph at lines 1094--1094
-\T1/cmr/m/n/12 Frei-tas, Le-o-nardo
+Underfull \hbox (badness 10000) in paragraph at lines 1098--1098
+\T1/cmr/m/n/12 RF19, RNF01--
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1094--1094
-\T1/cmr/m/n/12 Neh-rer Se-queira,
+Underfull \hbox (badness 8151) in paragraph at lines 1098--1098
+\T1/cmr/m/n/12 RNF05), his-tó-rias
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1094--1094
-\T1/cmr/m/n/12 Luan Sil-veira
- []
-
-
-Underfull \hbox (badness 3240) in paragraph at lines 1094--1094
-\T1/cmr/m/n/12 Al-ves de Moura,
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1094--1094
-\T1/cmr/m/n/12 Maira Silva de
- []
-
-
-Underfull \hbox (badness 1242) in paragraph at lines 1096--1096
+Underfull \hbox (badness 1242) in paragraph at lines 1100--1100
 []|\T1/cmr/m/n/12 Modelagem con-cei-
  []
 
 
-Underfull \hbox (badness 1132) in paragraph at lines 1096--1096
-[]|\T1/cmr/m/n/12 Luan Sil-veira Al-
+Underfull \hbox (badness 1173) in paragraph at lines 1102--1102
+\T1/cmr/m/n/12 ção, pro-tó-ti-pos de
  []
 
 
-Underfull \hbox (badness 3219) in paragraph at lines 1096--1096
-\T1/cmr/m/n/12 ves de Moura e
+Underfull \hbox (badness 10000) in paragraph at lines 1102--1102
+[]|\T1/cmr/m/n/12 Luan, Le-o-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1096--1097
-[]|\T1/cmr/m/n/12 Confirmar no-ta-ção grá-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1096--1097
-\T1/cmr/m/n/12 fica/cardinalidades e atu-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1096--1097
-\T1/cmr/m/n/12 a-li-zar ima-gem do DER
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1098--1098
-[]|\T1/cmr/m/n/12 Concepção da
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1098--1098
-\T1/cmr/m/n/12 so-lu-ção e pro-tó-
- []
-
-
-Underfull \hbox (badness 4492) in paragraph at lines 1098--1098
-\T1/cmr/m/n/12 ti-pos de in-ter-face
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1098--1098
-\T1/cmtt/m/n/12 Slide1.PNG\T1/cmr/m/n/12 --
- []
-
-
-Underfull \hbox (badness 1132) in paragraph at lines 1098--1098
-[]|\T1/cmr/m/n/12 Luan Sil-veira Al-
- []
-
-
-Underfull \hbox (badness 3219) in paragraph at lines 1098--1098
-\T1/cmr/m/n/12 ves de Moura e
- []
-
-
-Underfull \hbox (badness 2042) in paragraph at lines 1100--1100
+Underfull \hbox (badness 2042) in paragraph at lines 1104--1104
 []|\T1/cmr/m/n/12 Estratégia e ca-sos
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1100--1100
+Underfull \hbox (badness 10000) in paragraph at lines 1104--1104
 \T1/cmr/m/n/12 de teste pla-ne-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1100--1100
+Underfull \hbox (badness 10000) in paragraph at lines 1104--1104
 \T1/cmr/m/n/12 ja-dos \T1/cmtt/m/n/12 CT01\T1/cmr/m/n/12 --\T1/cmtt/m/n/12 CT48
  []
 
 
-Overfull \hbox (10.1658pt too wide) in alignment at lines 1089--1104
+Overfull \hbox (10.16624pt too wide) in alignment at lines 1091--1108
  [] [] [] [] 
  []
 
 [65
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 1113--1114
-[]|\T1/cmr/bx/n/12 Pendências
+Underfull \hbox (badness 10000) in paragraph at lines 1117--1117
+[]|\T1/cmr/bx/n/12 Atividades re-a-li-za-
  []
 
 
-Overfull \hbox (10.1658pt too wide) in alignment at lines 1110--1115
+Underfull \hbox (badness 6675) in paragraph at lines 1117--1118
+[]|\T1/cmr/bx/n/12 Pendências as-su-
+ []
+
+
+Overfull \hbox (10.16621pt too wide) in alignment at lines 1114--1119
  [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1117--1118
-[]|\T1/cmr/bx/n/12 Pendências
+Underfull \hbox (badness 10000) in paragraph at lines 1121--1121
+[]|\T1/cmr/bx/n/12 Atividades re-a-li-za-
  []
 
 
-Overfull \hbox (10.1658pt too wide) in alignment at lines 1115--1119
+Underfull \hbox (badness 6675) in paragraph at lines 1121--1122
+[]|\T1/cmr/bx/n/12 Pendências as-su-
+ []
+
+
+Overfull \hbox (10.16621pt too wide) in alignment at lines 1119--1123
  [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1120--1120
-[]|\T1/cmr/m/n/12 Calebe Al-ves
+Underfull \hbox (badness 1194) in paragraph at lines 1124--1124
+[]|\T1/cmr/m/n/12 Levantamento de con-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1120--1121
-[]|\T1/cmr/m/n/12 Conferir ali-nha-
+Underfull \hbox (badness 2573) in paragraph at lines 1124--1124
+\T1/cmr/m/n/12 wi-re-fra-mes \T1/cmr/m/it/12 mobile-first
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1120--1121
-\T1/cmr/m/n/12 mento fi-nal dos
+Underfull \hbox (badness 1997) in paragraph at lines 1124--1124
+\T1/cmr/m/n/12 (Ca-pí-tulo 9); con-so-li-
  []
 
 
-Underfull \hbox (badness 7344) in paragraph at lines 1120--1121
-\T1/cmr/m/n/12 flu-xos de co-mu-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1120--1121
-\T1/cmr/m/n/12 ni-ca-ção com os
- []
-
-
-Underfull \hbox (badness 1147) in paragraph at lines 1122--1122
-[]|\T1/cmr/m/n/12 Leonardo Neh-rer
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1122--1122
-[]|\T1/cmr/m/n/12 Apoio na de-fi-ni-ção
- []
-
-
-Underfull \hbox (badness 3128) in paragraph at lines 1122--1122
-\T1/cmr/m/n/12 de ce-ná-rios, or-ga-ni-
- []
-
-
-Underfull \hbox (badness 2293) in paragraph at lines 1122--1122
-[]|\T1/cmr/m/n/12 Síntese de ca-sos de
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1122--1122
-\T1/cmr/m/n/12 teste/apresentação e
- []
-
-
-Underfull \hbox (badness 1917) in paragraph at lines 1122--1123
-[]|\T1/cmr/m/n/12 Validar con-sis-tên-
- []
-
-
-Underfull \hbox (badness 3312) in paragraph at lines 1124--1124
-[]|\T1/cmr/m/n/12 Consolidação do re-
+Underfull \hbox (badness 3930) in paragraph at lines 1124--1124
+[]|\T1/cmr/m/n/12 Capítulos 1, 2 e 4;
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1124--1124
-\T1/cmr/m/n/12 la-tó-rio em L[]T[]X,
+\T1/cmr/m/n/12 di-a-gra-mas BPMN
+ []
+
+
+Overfull \hbox (33.6483pt too wide) in paragraph at lines 1124--1124
+\T1/cmtt/m/n/12 diagrama_processo_v3.png\T1/cmr/m/n/12 );
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1124--1124
-\T1/cmr/m/n/12 mo-de-la-gem con-cei-
+\T1/cmr/m/n/12 7 pro-tó-ti-pos de
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1124--1124
-\T1/cmr/m/n/12 tual (MER/DER e
- []
-
-
-Underfull \hbox (badness 7740) in paragraph at lines 1124--1124
-\T1/cmr/m/n/12 pa-ção (\T1/cmtt/m/n/12 Slide1.PNG\T1/cmr/m/n/12 --
- []
-
-
-Underfull \hbox (badness 6284) in paragraph at lines 1124--1124
-\T1/cmr/m/n/12 ção de ar-te-fa-tos e
+\T1/cmr/m/n/12 tela (\T1/cmtt/m/n/12 Slide1.PNG\T1/cmr/m/n/12 --
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1124--1124
-[]|\T1/cmr/m/n/12 Documento \T1/cmtt/m/n/12 .tex
+\T1/cmtt/m/n/12 Slide7.PNG\T1/cmr/m/n/12 ); Ta-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1124--1124
-\T1/cmr/m/n/12 con-so-li-dado, se-
+\T1/cmr/m/n/12 bela []9.1[] re-vi-sada;
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1124--1124
-\T1/cmr/m/n/12 ções de mo-de-la-
+\T1/cmr/m/n/12 código-fonte \T1/cmtt/m/n/12 .tex
  []
 
 
-Underfull \hbox (badness 2065) in paragraph at lines 1124--1125
-[]|\T1/cmr/m/n/12 Atualizar ima-gem
+Underfull \hbox (badness 1661) in paragraph at lines 1124--1125
+[]|\T1/cmr/m/n/12 Realizar a apre-sen-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1124--1125
-\T1/cmr/m/n/12 con-fir-ma-ção em
+Underfull \hbox (badness 1635) in paragraph at lines 1126--1126
+\T1/cmr/m/n/12 de-fi-ni-ção de es-copo e
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1124--1125
-\T1/cmr/m/n/12 aula e re-vi-sar
+Underfull \hbox (badness 2591) in paragraph at lines 1126--1126
+\T1/cmr/m/n/12 evo-lu-ção das en-tre-gas
  []
 
 
-Underfull \hbox (badness 7685) in paragraph at lines 1126--1126
-[]|\T1/cmr/m/n/12 Maira Silva de
+Underfull \hbox (badness 10000) in paragraph at lines 1126--1127
+\T1/cmr/m/n/12 e o en-cer-ra-mento
  []
 
 
-Overfull \hbox (10.1658pt too wide) in alignment at lines 1119--1128
+Underfull \hbox (badness 1584) in paragraph at lines 1126--1127
+\T1/cmr/m/n/12 da apre-sen-ta-ção do
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1128--1128
+[]|\T1/cmr/m/n/12 Elaboração do ci-clo
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1128--1128
+\T1/cmr/m/n/12 Dado--Informação--
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1128--1128
+\T1/cmr/m/n/12 Conhecimento--Decisão
+ []
+
+
+Underfull \hbox (badness 1137) in paragraph at lines 1128--1128
+\T1/cmr/m/n/12 (Ca-pí-tulo 3); es-pe-ci-fi-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1128--1128
+\T1/cmr/m/n/12 fun-ci-o-nais e 5 não
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1128--1128
+\T1/cmr/m/n/12 fun-ci-o-nais, his-tó-rias
+ []
+
+
+Underfull \hbox (badness 1721) in paragraph at lines 1128--1128
+\T1/cmr/m/n/12 de usu-á-rio e ce-ná-rios
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1128--1128
+\T1/cmr/m/n/12 BDD (Ca-pí-tulo 5);
+ []
+
+
+Underfull \hbox (badness 2680) in paragraph at lines 1128--1128
+\T1/cmr/m/n/12 pí-tulo 7); pre-pa-ra-ção
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1128--1128
+\T1/cmr/m/n/12 Ca-pí-tulo 5 com-pleto
+ []
+
+
+Underfull \hbox (badness 5622) in paragraph at lines 1128--1128
+\T1/cmr/m/n/12 (Qua-dros []5.1[], []5.2[] e
+ []
+
+
+Underfull \hbox (badness 1852) in paragraph at lines 1128--1128
+\T1/cmr/m/n/12 va-ci-dade, se-gu-rança e
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1128--1129
+\T1/cmr/m/n/12 de da-dos/decisão,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1128--1129
+\T1/cmr/m/n/12 re-qui-si-tos, ce-ná-rios
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1128--1129
+\T1/cmr/m/n/12 BDD e se-gu-rança
+ []
+
+
+Underfull \hbox (badness 1584) in paragraph at lines 1128--1129
+\T1/cmr/m/n/12 na apre-sen-ta-ção do
+ []
+
+
+Underfull \hbox (badness 7186) in paragraph at lines 1130--1130
+[]|\T1/cmr/m/n/12 Modelagem con-cei-tual
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1130--1130
+\T1/cmr/m/n/12 de teste pla-ne-ja-dos
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1130--1130
+\T1/cmtt/m/n/12 CT01\T1/cmr/m/n/12 --\T1/cmtt/m/n/12 CT48 \T1/cmr/m/n/12 (Ca-pí-tulo
+ []
+
+
+Underfull \hbox (badness 2181) in paragraph at lines 1130--1130
+\T1/cmr/m/n/12 ção dos sli-des 17--19,
+ []
+
+
+Underfull \hbox (badness 6775) in paragraph at lines 1130--1130
+[]|\T1/cmr/m/n/12 Capítulo 6 con-clu-ído
+ []
+
+
+Underfull \hbox (badness 5022) in paragraph at lines 1130--1131
+[]|\T1/cmr/m/n/12 Apresentar mo-de-la-
+ []
+
+
+Underfull \hbox (badness 1596) in paragraph at lines 1130--1131
+\T1/cmr/m/n/12 gem de da-dos, ca-
+ []
+
+
+Overfull \hbox (10.16621pt too wide) in alignment at lines 1123--1132
  [] [] [] [] 
  []
 
-[66] [67]
+[66] [67] [68]
 Cap\'{\i }tulo 11.
-[68
-
-]
-Cap\'{\i }tulo 12.
 [69
 
+] [70
+
 ]
-Cap\'{\i }tulo 13.
-[70
+Overfull \hbox (127.05382pt too wide) in paragraph at lines 1168--1169
+[]\T1/cmr/bx/n/12 Processo AS-IS (BPMN): []$\T1/cmtt/m/n/12 https : / / drive . google . com / file / d / 1-[]UuR5ZRIg0xbxW0WPMZH77EJXYYX93k _
+ []
+
+
+Overfull \hbox (85.42783pt too wide) in paragraph at lines 1169--1170
+[]\T1/cmr/bx/n/12 Processo TO-BE (BPMN): []$\T1/cmtt/m/n/12 https : / / drive . google . com / file / d / 1KR9rAoUygN9lerVT8X6fNb-[] _
+ []
+
+[71
 
 ] (projato_si_2026_2_grupo1_final.aux)
  ***********
@@ -7753,20 +7764,20 @@ L3 programming layer <2026-09-09>
 LaTeX Warning: There were undefined references.
 
 Package rerunfilecheck Info: File `projato_si_2026_2_grupo1_final.out' has not changed.
-(rerunfilecheck)             Checksum: 05654C952A8927965BFB08A166D16799;11387.
+(rerunfilecheck)             Checksum: E11B9AA3CD3414FB206166B4BB7996CB;11416.
  ) 
 Here is how much of TeX's memory you used:
- 12270 strings out of 467310
- 197642 string characters out of 5402813
- 748918 words of memory out of 5000000
- 41397 multiletter control sequences out of 15000+600000
- 641406 words of font info for 70 fonts, out of 8000000 for 9000
+ 12286 strings out of 467310
+ 197894 string characters out of 5402813
+ 748076 words of memory out of 5000000
+ 41405 multiletter control sequences out of 15000+600000
+ 641783 words of font info for 71 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  74i,8n,79p,1225b,630s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0800.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1200.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1200.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx2488.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1440.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1728.pk><C:/Users/luans/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/luans/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb>
-Output written on projato_si_2026_2_grupo1_final.pdf (71 pages, 1393196 bytes).
+ <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcti1200.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0800.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1200.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1200.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx2488.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1440.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1728.pk><C:/Users/luans/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/luans/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb>
+Output written on projato_si_2026_2_grupo1_final.pdf (72 pages, 1416659 bytes).
 PDF statistics:
- 1231 PDF objects out of 1440 (max. 8388607)
- 156 named destinations out of 1000 (max. 500000)
- 507 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1304 PDF objects out of 1440 (max. 8388607)
+ 163 named destinations out of 1000 (max. 500000)
+ 499 words of extra memory for PDF output out of 10000 (max. 10000000)
 

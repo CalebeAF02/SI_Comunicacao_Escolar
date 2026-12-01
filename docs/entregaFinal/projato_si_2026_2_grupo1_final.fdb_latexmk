@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1795741342.69345 "c:/Users/luans/OneDrive/Documentos/Aulas/UnB/Disciplinas/2026_2 SI/SI_Comunicacao_Escolar/docs/entregaFinal/projato_si_2026_2_grupo1_final.tex" "projato_si_2026_2_grupo1_final.pdf" "projato_si_2026_2_grupo1_final" 1795741351.79282 0
+["pdflatex"] 1796089435.09224 "c:/Users/luans/OneDrive/Documentos/Aulas/UnB/Disciplinas/2026_2 SI/SI_Comunicacao_Escolar/docs/entregaFinal/projato_si_2026_2_grupo1_final.tex" "projato_si_2026_2_grupo1_final.pdf" "projato_si_2026_2_grupo1_final" 1796089439.80719 0
   "../../assets/der.png" 1795736615 147210 2b28431a856a6ed7c8a5409550216189 ""
   "../../assets/diagram_as_is.png" 1795301663 244725 2e3bedbdc52c44cf734c47ffd4dd11c3 ""
   "../../assets/diagrama_processo_v3.png" 1793537932 626850 8f83d3891928496c456703ff13a816ff ""
@@ -22,6 +22,7 @@
   "C:/Users/luans/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecti1200.pk" 1795302741 39120 f9d6d3c653f6a3b141dc1cf500148fbd ""
   "C:/Users/luans/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ectt1200.pk" 1795354431 24152 dd449cc0ac1ffa51a4b49c5cee81655b ""
   "C:/Users/luans/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/tcrm1200.pk" 1794926732 14064 1adf88fd291beb62fb78f4770b3e9971 ""
+  "C:/Users/luans/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/tcti1200.pk" 1796087667 17172 3fd5e14bca8d2cfa847a56cd830db4ae ""
   "C:/Users/luans/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1794926714 13407175 199c7b16421cdb8b6b9de584d5c8f5a5 ""
   "C:/Users/luans/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecbx1200.tfm" 993061958 3200 b8d69bc738e5ef3e08cefeef3109ff56 ""
   "C:/Users/luans/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecbx1440.tfm" 993061960 3196 0b37fa3083e15c57cfa8c4ff52f2807a ""
@@ -35,6 +36,7 @@
   "C:/Users/luans/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecti1200.tfm" 993062324 2832 28bbd97ca29f46e76c87a158a9915203 ""
   "C:/Users/luans/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ectt1200.tfm" 993062344 1348 c48a0620e07683860afba1730adf9e53 ""
   "C:/Users/luans/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/tcrm1200.tfm" 993062508 1444 95ffe0f19b974d50849790c8225c7ef7 ""
+  "C:/Users/luans/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/tcti1200.tfm" 993062558 1604 64544291d47abfccebbf78eacbe2faaf ""
   "C:/Users/luans/AppData/Local/Programs/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1233951848 1004 54797486969f23fa377b128694d548df ""
   "C:/Users/luans/AppData/Local/Programs/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmex8.tfm" 1233951848 988 bdf658c3bfc2d96d3c8b02cfc1c94c20 ""
   "C:/Users/luans/AppData/Local/Programs/MiKTeX/fonts/tfm/public/amsfonts/symbols/msam10.tfm" 1233951854 916 f87d7c45f9c908e672703b83b72241a3 ""
@@ -112,11 +114,11 @@
   "C:/Users/luans/AppData/Local/Programs/MiKTeX/tex/latex/tools/tabularx.sty" 1793366916 7243 8b721d4f043b17b3e2ea32173c7958d7 ""
   "C:/Users/luans/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "C:/Users/luans/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
-  "c:/Users/luans/OneDrive/Documentos/Aulas/UnB/Disciplinas/2026_2 SI/SI_Comunicacao_Escolar/docs/entregaFinal/projato_si_2026_2_grupo1_final.tex" 1795741326 131904 ae5156b3df92eb8be821bb75c0bdff66 ""
-  "projato_si_2026_2_grupo1_final.aux" 1795741349 18013 503c1493e3d1303d3bbc7cf8febc8dfc "pdflatex"
-  "projato_si_2026_2_grupo1_final.out" 1795741349 11387 05654c952a8927965bfb08a166d16799 "pdflatex"
-  "projato_si_2026_2_grupo1_final.tex" 1795741326 131904 ae5156b3df92eb8be821bb75c0bdff66 ""
-  "projato_si_2026_2_grupo1_final.toc" 1795741349 5213 619d00bdda2364ff0b4e0e958b63b43d "pdflatex"
+  "c:/Users/luans/OneDrive/Documentos/Aulas/UnB/Disciplinas/2026_2 SI/SI_Comunicacao_Escolar/docs/entregaFinal/projato_si_2026_2_grupo1_final.tex" 1796089434 136438 ac03adcaccb5a090bbcf2a2c3154e54d ""
+  "projato_si_2026_2_grupo1_final.aux" 1796089438 17889 b9dce67a5ca36d1aa8c8eaf6afd7ae99 "pdflatex"
+  "projato_si_2026_2_grupo1_final.out" 1796089438 11416 e11b9aa3cd3414fb206166b4bb7996cb "pdflatex"
+  "projato_si_2026_2_grupo1_final.tex" 1796089434 136438 ac03adcaccb5a090bbcf2a2c3154e54d ""
+  "projato_si_2026_2_grupo1_final.toc" 1796089438 5169 c91f3585e72f6137f78aac6532f0f8a1 "pdflatex"
   (generated)
   "projato_si_2026_2_grupo1_final.aux"
   "projato_si_2026_2_grupo1_final.fls"

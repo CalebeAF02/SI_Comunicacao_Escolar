@@ -37,21 +37,22 @@
 \contentsline {chapter}{\numberline {6}Modelagem dos dados}{39}{chapter.6}%
 \contentsline {section}{\numberline {6.1}Descrição conceitual — MER}{39}{section.6.1}%
 \contentsline {section}{\numberline {6.2}Representação gráfica — DER}{43}{section.6.2}%
-\contentsline {section}{\numberline {6.3}Regras e validação do modelo}{45}{section.6.3}%
-\contentsline {subsection}{\numberline {6.3.1}Relacionamentos relevantes e cardinalidades}{45}{subsection.6.3.1}%
-\contentsline {subsection}{\numberline {6.3.2}Correspondência entre dados, requisitos e processo}{45}{subsection.6.3.2}%
-\contentsline {chapter}{\numberline {7}Concepção da solução e prototipação}{48}{chapter.7}%
-\contentsline {section}{\numberline {7.1}Visão da solução}{48}{section.7.1}%
-\contentsline {section}{\numberline {7.2}Protótipos de interface}{49}{section.7.2}%
-\contentsline {section}{\numberline {7.3}Privacidade, segurança e qualidade da informação}{53}{section.7.3}%
-\contentsline {chapter}{\numberline {8}Verificação e testes}{55}{chapter.8}%
-\contentsline {section}{\numberline {8.1}Estratégia de verificação}{55}{section.8.1}%
-\contentsline {section}{\numberline {8.2}Casos e cenários de teste}{55}{section.8.2}%
-\contentsline {section}{\numberline {8.3}Resultados e pendências}{62}{section.8.3}%
-\contentsline {chapter}{\numberline {9}Integração e consistência dos artefatos}{63}{chapter.9}%
-\contentsline {section}{\numberline {9.1}Correções após revisões das entregas anteriores}{64}{section.9.1}%
-\contentsline {chapter}{\numberline {10}Planejamento e responsabilidades}{65}{chapter.10}%
-\contentsline {section}{\numberline {10.1}Etapas e situação atual}{65}{section.10.1}%
-\contentsline {section}{\numberline {10.2}Contribuições individuais}{66}{section.10.2}%
-\contentsline {chapter}{\numberline {11}Considerações finais}{69}{chapter.11}%
-\contentsline {section}{\numberline {11.1}Diagramas em alta resolução}{71}{section.11.1}%
+\contentsline {section}{\numberline {6.3}Modelo Relacional — MR}{45}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Regras e validação do modelo}{46}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Relacionamentos relevantes e cardinalidades}{46}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Correspondência entre dados, requisitos e processo}{46}{subsection.6.4.2}%
+\contentsline {chapter}{\numberline {7}Concepção da solução e prototipação}{49}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Visão da solução}{49}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Protótipos de interface}{50}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Privacidade, segurança e qualidade da informação}{54}{section.7.3}%
+\contentsline {chapter}{\numberline {8}Verificação e testes}{56}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Estratégia de verificação}{56}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Casos e cenários de teste}{56}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Resultados e pendências}{63}{section.8.3}%
+\contentsline {chapter}{\numberline {9}Integração e consistência dos artefatos}{64}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Correções após revisões das entregas anteriores}{65}{section.9.1}%
+\contentsline {chapter}{\numberline {10}Planejamento e responsabilidades}{66}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Etapas e situação atual}{66}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Contribuições individuais}{67}{section.10.2}%
+\contentsline {chapter}{\numberline {11}Considerações finais}{70}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Diagramas em alta resolução}{72}{section.11.1}%

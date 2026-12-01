@@ -1,6 +1,7 @@
 \chapter{Modelagem dos dados}
 
 \section{Descrição conceitual — MER}
+\label{sec:mer}
 
 A modelagem conceitual de dados estrutura os assuntos do domínio escolar sobre os quais o sistema precisa registrar informações, definindo as entidades, os atributos que as caracterizam, os identificadores que distinguem cada ocorrência e os relacionamentos expressos por verbos, articulados às regras de negócio e às dúvidas a validar no processo real. Esse modelo consolida as demandas dos requisitos funcionais e das informações necessárias à operação sem antecipar a representação gráfica visual.
 
@@ -94,7 +95,7 @@ Os relacionamentos entre essas entidades são formulados por meio de verbos que 
 
 \section{Representação gráfica — DER}
 
-O Diagrama Entidade-Relacionamento (DER) apresentado na Figura~\ref{fig:der-modelo} traduz o modelo conceitual descrito no MER (Seção~\ref{sec:mer}), representando as entidades, seus respectivos atributos e identificadores, bem como os relacionamentos e as cardinalidades mínimas e máximas que expressam as regras de negócio do domínio escolar. Para a representação gráfica, adotou-se a notação de Peter Chen, na qual as entidades são representadas por retângulos, os relacionamentos por losangos associados aos respectivos verbos e os atributos por elipses conectadas às suas entidades.
+O Diagrama Entidade-Relacionamento (DER) apresentado na Figura~\ref{fig:der-modelo} traduz o modelo conceitual descrito no MER (Seção~\ref{sec:mer}), representando as entidades, seus respectivos atributos e identificadores, bem como os relacionamentos e as cardinalidades mínimas e máximas que expressam as regras de negócio do domínio escolar. Para a representação gráfica, adotou-se a notação de Peter Chen~\cite{chen1976}, na qual as entidades são representadas por retângulos, os relacionamentos por losangos associados aos respectivos verbos e os atributos por elipses conectadas às suas entidades.
 
 \begin{figure}[H]
     \centering
@@ -111,6 +112,29 @@ A leitura do diagrama apresenta a organização dos dados em quatro núcleos pri
     \item \textbf{Comunicação institucional, moderação e engajamento:} \textbf{FUNCIONARIO} cria \textbf{AVISO}, que se relaciona com \textbf{AVISO\_SEGMENTACAO} para direcionamento por público-alvo, com \textbf{AUTORIZACAO\_AVISO} (avaliada por funcionário habilitado) quando há necessidade de aprovação prévia, com \textbf{ENVIO} para registro dos canais acionados e com \textbf{VISUALIZACAO}, \textbf{REACAO\_AVISO} e \textbf{COMENTARIO} para acompanhamento de ciência e interação dos usuários.
     \item \textbf{Atendimento e troca de mensagens:} \textbf{PESSOA} atua tanto no envio quanto no recebimento de \textbf{MENSAGEM}, que pode possuir registros associados em \textbf{RESPOSTA\_MENSAGEM} para documentar a devolutiva oficial da escola ao solicitante.
 \end{itemize}
+
+\section{Modelo Relacional — MR}
+\label{sec:mr}
+
+O Modelo Relacional (MR), ilustrado na Figura~\ref{fig:mr-modelo} e elaborado com apoio do PlantUML~\cite{plantuml}, traduz o modelo conceitual e o DER em estruturas tabulares adequadas à implementação em um sistema gerenciador de banco de dados relacional (SGBDR), explicitando tabelas, colunas, tipos de dados, chaves primárias (\texttt{PK}), chaves estrangeiras (\texttt{FK}) e restrições de domínio.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{../../assets/mr.png}
+    \caption{Diagrama do Modelo Relacional (MR) organizado por domínios do sistema.}
+    \label{fig:mr-modelo}
+\end{figure}
+
+Na representação relacional, as tabelas foram agrupadas em quatro domínios funcionais para facilitar a leitura e a manutenção do esquema:
+
+\begin{itemize}
+    \item \textbf{Usuários e Perfil:} centraliza os dados cadastrais em \texttt{PESSOA} (com unicidade em \texttt{usuario} e \texttt{email} e referência a \texttt{NIVEL\_ACESSO}), especializando-se por \texttt{pessoa\_id} (\texttt{PK} e \texttt{FK}) em \texttt{ALUNO}, \texttt{RESPONSAVEL} e \texttt{FUNCIONARIO} (com tipos enumerados para o perfil funcional), além da tabela associativa \texttt{PARENTESCO} com chave primária composta \texttt{(aluno\_id, responsavel\_id)}.
+    \item \textbf{Estrutura Acadêmica:} organiza \texttt{TURMA} e \texttt{DISCIPLINA} e modela \texttt{ALUNO\_TURMA} com chave composta \texttt{(aluno\_id, turma\_id)} e \texttt{status\_matricula} enumerado. A tabela \texttt{OFERTA\_ACADEMICA} reúne \texttt{turma\_id}, \texttt{disciplina\_id}, \texttt{professor\_id} e atributos de agendamento (\texttt{dias}, \texttt{turnos}, \texttt{horarios}, \texttt{hora\_inicio} e \texttt{hora\_fim}), servindo de base para \texttt{NOTA} (com \texttt{valor\_nota} em \texttt{decimal(5,2)}) e \texttt{FREQUENCIA}.
+    \item \textbf{Comunicação e Avisos:} contempla \texttt{AVISO}, \texttt{AUTORIZACAO\_AVISO} (com fluxo de avaliação e \texttt{feedback}), \texttt{MENSAGEM} (ligando remetente responsável e destinatário funcionário) e \texttt{RESPOSTA\_MENSAGEM}. Inclui ainda \texttt{AVISO\_SEGMENTACAO}, com \texttt{tipo\_alvo} enumerado e \texttt{alvo\_id} anulável tratado como referência polimórfica na aplicação.
+    \item \textbf{Engajamento e Interações:} registra a distribuição em \texttt{ENVIO}, os comentários em \texttt{COMENTARIO} e as interações de leitura e reação em \texttt{VISUALIZACAO} e \texttt{REACAO\_AVISO}, ambas com chave primária composta \texttt{(aviso\_id, pessoa\_id)}.
+\end{itemize}
+
+Como ponto de atenção técnica no esquema relacional, \texttt{alvo\_id} em \texttt{AVISO\_SEGMENTACAO} atua como chave estrangeira polimórfica (podendo apontar para diferentes alvos conforme \texttt{tipo\_alvo}), o que exige validação de integridade na camada de aplicação ou por meio de gatilhos/\textit{triggers} no banco, além da padronização de grafia em valores enumerados como \texttt{CORDENADOR}.
 
 \section{Regras e validação do modelo}
 

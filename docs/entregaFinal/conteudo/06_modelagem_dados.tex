@@ -1,0 +1,182 @@
+\chapter{Modelagem dos dados}
+
+\section{Descrição conceitual — MER}
+
+A modelagem conceitual de dados estrutura os assuntos do domínio escolar sobre os quais o sistema precisa registrar informações, definindo as entidades, os atributos que as caracterizam, os identificadores que distinguem cada ocorrência e os relacionamentos expressos por verbos, articulados às regras de negócio e às dúvidas a validar no processo real. Esse modelo consolida as demandas dos requisitos funcionais e das informações necessárias à operação sem antecipar a representação gráfica visual.
+
+O Quadro~\ref{tab:mer-entidades} apresenta as entidades conceituais do projeto, seu significado no domínio, seus identificadores e seus atributos principais (incluindo atributos de identificação, vínculo e controle presentes na modelagem).
+
+\begin{longtable}{|p{3.0cm}|p{3.8cm}|p{2.3cm}|p{5.5cm}|}
+\caption{Entidades, significado, identificadores e atributos principais do MER.} \label{tab:mer-entidades} \\
+\hline
+\textbf{Entidade} & \textbf{Significado} & \textbf{Identificador} & \textbf{Atributos principais} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Entidade} & \textbf{Significado} & \textbf{Identificador} & \textbf{Atributos principais} \\
+\hline
+\endhead
+PESSOA & Representa um indivíduo cadastrado no sistema, base para perfis institucionais e de acompanhamento. & id & usuario, email, nome, cpf, telefone, senha\_hash, nivel\_acesso\_id \\
+\hline
+ALUNO & Representa o estudante vinculado a uma pessoa para registro acadêmico e acompanhamento escolar. & pessoa\_id & pessoa\_id, matricula, serie \\
+\hline
+RESPONSAVEL & Representa o responsável ou tutor legal associado a uma pessoa para acompanhamento de alunos. & pessoa\_id & pessoa\_id, telefone\_emergencia \\
+\hline
+PARENTESCO & Representa o vínculo de parentesco ou responsabilidade entre um aluno e um responsável. & aluno\_id, responsavel\_id & aluno\_id, responsavel\_id, grau\_parentesco \\
+\hline
+FUNCIONARIO & Representa o membro da equipe escolar vinculado a uma pessoa para atuação e moderação. & pessoa\_id & pessoa\_id, registro\_funcional, tipo \\
+\hline
+NIVEL\_ACESSO & Define o perfil de permissão e as capacidades operacionais atribuídas aos usuários. & id & descricao, criar\_msm, dist\_msm, resp\_msm, criar\_aviso, aval\_aviso, rcb\_aviso \\
+\hline
+TURMA & Representa um grupamento escolar de alunos em determinado período de vigência. & id & nome, ano, sala, inicio\_vigencia, fim\_vigencia \\
+\hline
+DISCIPLINA & Representa uma matéria ou componente curricular do contexto escolar. & id & nome, codigo \\
+\hline
+ALUNO\_TURMA & Registra o vínculo e a situação de matrícula de um aluno em uma turma. & aluno\_id, turma\_id & aluno\_id, turma\_id, data\_matricula, status\_matricula \\
+\hline
+OFERTA\_ACADEMICA & Representa a oferta de uma disciplina a uma turma, com docente e programação de horários. & id & turma\_id, disciplina\_id, professor\_id, dias, turnos, horarios, hora\_inicio, hora\_fim \\
+\hline
+NOTA & Registra o resultado avaliativo obtido por um aluno em uma oferta acadêmica. & id & valor\_nota, nome\_avaliacao, data\_lancamento \\
+\hline
+FREQUENCIA & Registra a presença ou ausência de um aluno em atividade letiva de uma oferta acadêmica. & id & data\_aula, status\_presenca \\
+\hline
+AVISO & Representa um aviso ou comunicado institucional elaborado para divulgação na comunidade escolar. & id & autor\_id, titulo, descricao, formato, url, exige\_autorizacao, nivel\_urgencia, data\_criacao, data\_publicacao, status \\
+\hline
+AVISO\_SEGMENTACAO & Define os critérios ou alvos específicos de segmentação de um aviso. & id & aviso\_id, tipo\_alvo, alvo\_id \\
+\hline
+MENSAGEM & Representa uma mensagem particular, dúvida, justificativa ou solicitação trocada no sistema. & id & remetente\_id, destinatario\_id, titulo, descricao, formato, url, tipo, data\_criacao, status \\
+\hline
+RESPOSTA\_MENSAGEM & Registra a resposta emitida em resposta a uma mensagem. & id & mensagem\_id, titulo, descricao, data\_criacao \\
+\hline
+AUTORIZACAO\_AVISO & Registra a análise, a decisão e o parecer de autorização de um aviso. & id & aviso\_id, avaliador\_id, data\_solicitacao, data\_avaliacao, status, feedback \\
+\hline
+ENVIO & Registra a efetivação do envio de um aviso por canal e critério de segmentação. & id & aviso\_id, data\_envio, canal, tipo\_segmentacao \\
+\hline
+VISUALIZACAO & Registra a visualização ou ciência de um item por uma pessoa. & aviso\_id, pessoa\_id & aviso\_id, pessoa\_id, data\_hora\_visualizacao \\
+\hline
+REACAO\_AVISO & Registra a reação de uma pessoa a um aviso publicado. & aviso\_id, pessoa\_id & aviso\_id, pessoa\_id, tipo \\
+\hline
+COMENTARIO & Registra um comentário associado a um aviso. & id & texto, data\_criacao \\
+\hline
+\end{longtable}
+
+Os relacionamentos entre essas entidades são formulados por meio de verbos que expressam a associação no domínio, acompanhados das regras de negócio e definições a confirmar junto à realidade escolar:
+
+\begin{itemize}
+    \item \textbf{Nível de Acesso} \textit{define} \textbf{Pessoa}: define permissões específicas (como criar ou distribuir mensagens, criar ou avaliar avisos e visualizar o \textit{feed}) para cada nível de acesso.
+    \item \textbf{Responsável} \textit{possui} \textbf{Parentesco}: indica o vínculo de responsabilidade de um responsável; exige confirmar o grau de parentesco exato e quantos responsáveis um aluno pode ter vinculados simultaneamente.
+    \item \textbf{Aluno} \textit{possui} \textbf{Parentesco}: associa o aluno ao vínculo de parentesco; requer confirmar como o sistema valida esse vínculo e a responsabilidade legal pelo aluno.
+    \item \textbf{Funcionário} \textit{orienta} \textbf{Turma}: indica a orientação de turma por funcionário; exige confirmar se um funcionário (como professor orientador) pode orientar mais de uma turma no mesmo período letivo.
+    \item \textbf{Aluno} \textit{matricula} \textbf{Aluno\_Turma}: associa o aluno ao registro de matrícula na turma; requer confirmar como registrar o histórico de turmas anteriores e o status do aluno (matriculado, desmatriculado, transferido ou concluído).
+    \item \textbf{Turma} \textit{engloba} \textbf{Aluno\_Turma}: agrupa os vínculos de matrícula da turma; exige confirmar a capacidade máxima de alunos permitida por turma em cada ano letivo.
+    \item \textbf{Turma} \textit{possui} \textbf{Oferta Acadêmica}: relaciona a turma às ofertas que compõem sua grade; requer confirmar a estrutura de disciplinas, dias da semana, turnos e horários associados.
+    \item \textbf{Disciplina} \textit{compoe} \textbf{Oferta Acadêmica}: vincula a disciplina às ofertas em que é ministrada; exige confirmar se a mesma disciplina pode ser ofertada múltiplas vezes para a mesma turma em horários diferentes.
+    \item \textbf{Funcionário} \textit{ministra} \textbf{Oferta Acadêmica}: indica a atuação docente na oferta; requer confirmar se um professor pode lecionar a mesma oferta em conjunto com outro docente ou se há apenas um responsável por oferta.
+    \item \textbf{Oferta Acadêmica} \textit{registra} \textbf{Nota}: vincula os lançamentos avaliativos à oferta acadêmica; exige confirmar critérios de lançamento, etapas de avaliação permitidas e pesos por atividade.
+    \item \textbf{Aluno} \textit{recebe} \textbf{Nota}: associa as notas ao aluno; requer confirmar como o aluno e seus responsáveis consultam o boletim e as notas parciais lançadas pelo professor.
+    \item \textbf{Oferta Acadêmica} \textit{controla} \textbf{Frequência}: vincula os registros de frequência à oferta acadêmica; exige confirmar se o lançamento ocorre por aula diária ou horário ou se é consolidado por período ou dia letivo.
+    \item \textbf{Aluno} \textit{acumula} \textbf{Frequência}: associa os registros de presença e ausência ao aluno; requer confirmar o cálculo da porcentagem de presença mínima obrigatória e o registro de faltas justificadas.
+    \item \textbf{Funcionário} \textit{cria} \textbf{Aviso}: indica a autoria do aviso por funcionário; exige confirmar quais categorias de funcionários têm autonomia para criar avisos institucionais e quais exigem moderação prévia.
+    \item \textbf{Aviso} \textit{segmenta} \textbf{Aviso\_Segmentação}: associa o aviso aos critérios de direcionamento; requer confirmar se um aviso pode ser direcionado simultaneamente a múltiplas turmas, séries específicas ou a toda a escola.
+    \item \textbf{Aviso} \textit{pode\_requerer} \textbf{Autorização Aviso}: indica a submissão condicional do aviso à autorização; exige confirmar se todo aviso criado exige aprovação prévia de um avaliador (diretor ou coordenador) antes da liberação.
+    \item \textbf{Funcionário} \textit{avalia} \textbf{Autorização Aviso}: indica a análise do pedido de autorização pelo funcionário avaliador; exige confirmar se o avaliador pode retornar o aviso com \textit{feedback} para correções do autor antes da aprovação final.
+    \item \textbf{Pessoa} \textit{envia} \textbf{Mensagem}: registra a origem do envio de mensagens; requer confirmar como funciona o fluxo de envio e direcionamento de dúvidas ou mensagens diretas entre usuários.
+    \item \textbf{Pessoa} \textit{recebe} \textbf{Mensagem}: registra o recebimento da mensagem pelo destinatário; requer confirmar se o destinatário recebe notificações em tempo real ao ser acionado em uma nova mensagem.
+    \item \textbf{Mensagem} \textit{possui} \textbf{Resposta Mensagem}: associa as respostas à mensagem original; exige confirmar se há árvore de respostas encadeadas ou apenas fluxo linear de réplica.
+    \item \textbf{Aviso} \textit{gera} \textbf{Envio}: vincula o aviso aos registros de envio; requer confirmar quais canais de transmissão (notificação no aplicativo, portal, e-mail) são acionados automaticamente na publicação.
+    \item \textbf{Aviso} \textit{compoe} \textbf{Reação Aviso}: vincula as reações ao aviso publicado; requer confirmar quais tipos de reações (curtidas, \textit{emojis}) os usuários podem registrar.
+    \item \textbf{Pessoa} \textit{compoe} \textbf{Reação Aviso}: vincula a reação à pessoa que a registrou; requer confirmar se cada usuário registra apenas uma reação por aviso ou pode alterá-la posteriormente.
+    \item \textbf{Aviso} \textit{compoe} \textbf{Comentario}: vincula os comentários ao aviso; requer confirmar se os comentários passam por moderação prévia antes de ficarem visíveis aos demais usuários.
+    \item \textbf{Pessoa} \textit{compoe} \textbf{Comentario}: vincula o comentário à pessoa autora; requer confirmar quem tem permissão para excluir comentários inadequados em um aviso institucional.
+    \item \textbf{Pessoa} \textit{recebe} \textbf{Visualização}: associa a visualização à pessoa; requer confirmar como é registrado o carimbo de data e hora para comprovar a leitura de um aviso obrigatório.
+    \item \textbf{Aviso} \textit{registra} \textbf{Visualização}: associa as visualizações ao aviso; requer confirmar se o sistema gera relatórios consolidados para a diretoria indicando quem visualizou ou deixou de visualizar o aviso.
+\end{itemize}
+
+\section{Representação gráfica — DER}
+
+O Diagrama Entidade-Relacionamento (DER) apresentado na Figura~\ref{fig:der-modelo} traduz o modelo conceitual descrito no MER (Seção~\ref{sec:mer}), representando as entidades, seus respectivos atributos e identificadores, bem como os relacionamentos e as cardinalidades mínimas e máximas que expressam as regras de negócio do domínio escolar. Para a representação gráfica, adotou-se a notação de Peter Chen, na qual as entidades são representadas por retângulos, os relacionamentos por losangos associados aos respectivos verbos e os atributos por elipses conectadas às suas entidades.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{../../assets/der.png}
+    \caption{Diagrama Entidade-Relacionamento (DER) do sistema em notação Peter Chen.}
+    \label{fig:der-modelo}
+\end{figure}
+
+A leitura do diagrama apresenta a organização dos dados em quatro núcleos principais integrados, que refletem a estrutura do domínio escolar e as funcionalidades do sistema:
+
+\begin{itemize}
+    \item \textbf{Identidade, perfis e vínculos familiares:} a entidade \textbf{PESSOA} centraliza os dados cadastrais básicos e se especializa em \textbf{ALUNO}, \textbf{RESPONSAVEL} e \textbf{FUNCIONARIO}, associando-se a \textbf{NIVEL\_ACESSO} (cardinalidade $(1,1)$ de pessoa para $(0,n)$ de nível de acesso) para definição das permissões operacionais, enquanto \textbf{PARENTESCO} formaliza a relação entre responsáveis e alunos.
+    \item \textbf{Estrutura acadêmica e acompanhamento escolar:} \textbf{TURMA} e \textbf{DISCIPLINA} compõem \textbf{OFERTA\_ACADEMICA} (ministrada por \textbf{FUNCIONARIO}), enquanto \textbf{ALUNO\_TURMA} vincula os estudantes às turmas vigentes e os registros de \textbf{NOTA} e \textbf{FREQUENCIA} associam o desempenho e a assiduidade de cada aluno às respectivas ofertas acadêmicas.
+    \item \textbf{Comunicação institucional, moderação e engajamento:} \textbf{FUNCIONARIO} cria \textbf{AVISO}, que se relaciona com \textbf{AVISO\_SEGMENTACAO} para direcionamento por público-alvo, com \textbf{AUTORIZACAO\_AVISO} (avaliada por funcionário habilitado) quando há necessidade de aprovação prévia, com \textbf{ENVIO} para registro dos canais acionados e com \textbf{VISUALIZACAO}, \textbf{REACAO\_AVISO} e \textbf{COMENTARIO} para acompanhamento de ciência e interação dos usuários.
+    \item \textbf{Atendimento e troca de mensagens:} \textbf{PESSOA} atua tanto no envio quanto no recebimento de \textbf{MENSAGEM}, que pode possuir registros associados em \textbf{RESPOSTA\_MENSAGEM} para documentar a devolutiva oficial da escola ao solicitante.
+\end{itemize}
+
+\section{Regras e validação do modelo}
+
+A validação do modelo conceitual busca explicar os relacionamentos mais relevantes e suas cardinalidades, além de verificar a correspondência entre os dados modelados, os requisitos especificados e os processos do sistema.
+
+\subsection{Relacionamentos relevantes e cardinalidades}
+
+Os principais relacionamentos do modelo organizam os perfis, a estrutura acadêmica, a comunicação institucional e o atendimento às demandas da comunidade escolar, com cardinalidades que refletem as regras do domínio:
+
+\begin{itemize}
+    \item \textbf{NIVEL\_ACESSO} define as permissões de \textbf{PESSOA} (cada pessoa possui um nível de acesso, enquanto um nível de acesso pode associar-se a várias pessoas). \textbf{PESSOA} especializa-se em \textbf{ALUNO}, \textbf{RESPONSAVEL} e \textbf{FUNCIONARIO} conforme o papel institucional, e o vínculo familiar entre \textbf{ALUNO} e \textbf{RESPONSAVEL} é formalizado por \textbf{PARENTESCO}.
+    \item \textbf{ALUNO} vincula-se a \textbf{TURMA} por meio de \textbf{ALUNO\_TURMA} (relação muitos-para-muitos associativa), e \textbf{TURMA}, \textbf{DISCIPLINA} e \textbf{FUNCIONARIO} articulam-se em \textbf{OFERTA\_ACADEMICA} (e na orientação de turma), servindo de base para os registros de \textbf{NOTA} e \textbf{FREQUENCIA} vinculados ao aluno e à oferta.
+    \item \textbf{FUNCIONARIO} cria \textbf{AVISO}, que pode exigir moderação em \textbf{AUTORIZACAO\_AVISO} (um aviso pode ter zero, uma ou mais solicitações de autorização ao longo de seu ciclo de revisão, vinculadas a um avaliador). A segmentação do público ocorre por \textbf{AVISO\_SEGMENTACAO}, e a distribuição é registrada em \textbf{ENVIO} (um aviso pode gerar um ou mais envios conforme canais e segmentações).
+    \item \textbf{AVISO} e \textbf{PESSOA} associam-se a \textbf{VISUALIZACAO}, \textbf{REACAO\_AVISO} e \textbf{COMENTARIO} para registrar leitura e interação, enquanto \textbf{PESSOA} envia e recebe \textbf{MENSAGEM}, que pode ter registros associados em \textbf{RESPOSTA\_MENSAGEM} para formalizar a devolutiva.
+\end{itemize}
+
+\subsection{Correspondência entre dados, requisitos e processo}
+
+Para validar se o modelo de dados sustenta o que foi especificado nos requisitos e modelado nos fluxos do processo, o Quadro~\ref{tab:correspondencia-mer} cruza os requisitos funcionais com as entidades e atributos correspondentes e aponta as regras ou definições que ainda precisam ser confirmadas na prática escolar.
+
+\begin{longtable}{|p{3.4cm}|p{4.8cm}|p{6.4cm}|}
+\caption{Correspondência entre requisitos funcionais, dados do modelo e pontos de confirmação.} \label{tab:correspondencia-mer} \\
+\hline
+\textbf{Requisito / necessidade} & \textbf{Dados e entidades} & \textbf{Regra ou ponto a confirmar} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Requisito / necessidade} & \textbf{Dados e entidades} & \textbf{Regra ou ponto a confirmar} \\
+\hline
+\endhead
+\textbf{RF01:} Criar e enviar mensagem particular do tutor & \textbf{MENSAGEM} (\texttt{remetente\_id}, \texttt{destinatario\_id}, \texttt{titulo}, \texttt{descricao}, \texttt{tipo}, \texttt{data\_criacao}, \texttt{status}) & Confirmar o direcionamento inicial da demanda particular para o setor responsável. \\
+\hline
+\textbf{RF02:} Criar e salvar aviso ou comunicado & \textbf{AVISO} (\texttt{autor\_id}, \texttt{titulo}, \texttt{descricao}, \texttt{formato}, \texttt{status}, \texttt{data\_criacao}) & Confirmar quais categorias ou situações exigem aprovação prévia pela escola. \\
+\hline
+\textbf{RF03:} Selecionar público-alvo do aviso & \textbf{AVISO\_SEGMENTACAO}, \textbf{TURMA}, \textbf{ALUNO}, \textbf{ALUNO\_TURMA}, \textbf{OFERTA\_ACADEMICA} & Validar como a segmentação por turma ou série alcança os alunos e responsáveis vinculados. \\
+\hline
+\textbf{RF04:} Selecionar canais de divulgação & \textbf{ENVIO} (\texttt{canal}, \texttt{data\_envio}, \texttt{tipo\_segmentacao}) & Confirmar quais canais de notificação e divulgação serão efetivamente integrados. \\
+\hline
+\textbf{RF05:} Distribuir mensagem para o respondente adequado & \textbf{MENSAGEM} (\texttt{remetente\_id}, \texttt{destinatario\_id}, \texttt{status}) & Definir como o sistema identifica ou encaminha a mensagem ao respondente competente. \\
+\hline
+\textbf{RF06:} Visualizar e avaliar solicitação de aviso & \textbf{AUTORIZACAO\_AVISO} (\texttt{aviso\_id}, \texttt{avaliador\_id}, \texttt{status}) & Confirmar quais papéis possuem permissão formal para avaliar solicitações. \\
+\hline
+\textbf{RF07:} Direcionar fluxo conforme decisão de autorização & \textbf{AUTORIZACAO\_AVISO} (\texttt{status}, \texttt{feedback}) & Verificar se a aprovação leva diretamente à publicação ou a nova etapa de envio. \\
+\hline
+\textbf{RF08:} Registrar motivo da inviabilidade e notificar emissor & \textbf{AUTORIZACAO\_AVISO} (\texttt{feedback}, \texttt{status}); \textbf{AVISO} (\texttt{status}) & Definir como registrar e comunicar de forma motivada o indeferimento ao autor. \\
+\hline
+\textbf{RF09:} Emitir comunicação de aprovação & \textbf{AUTORIZACAO\_AVISO} (\texttt{status}); \textbf{AVISO} (\texttt{status}) & Confirmar se a comunicação de aprovação ocorre no sistema, por notificação ou ambos. \\
+\hline
+\textbf{RF10:} Indicar se o aviso requer autorização prévia & \textbf{AVISO} (\texttt{exige\_autorizacao}); \textbf{NIVEL\_ACESSO} & Confirmar se a exigência de autorização decorre do nível de acesso, da categoria ou de regra da escola. \\
+\hline
+\textbf{RF11:} Avaliar mensagem recebida do tutor & \textbf{MENSAGEM}, \textbf{VISUALIZACAO} & Confirmar se há necessidade de registrar data e hora da análise inicial pelo respondente. \\
+\hline
+\textbf{RF12:} Responder diretamente ou devolver mensagem & \textbf{MENSAGEM} (\texttt{status}) & Definir o registro simples do desvio entre responder diretamente e devolver para redistribuição. \\
+\hline
+\textbf{RF13:} Retornar mensagem para fila de distribuição geral & \textbf{MENSAGEM} (\texttt{status} de redistribuição) & Confirmar para qual fila ou painel a mensagem retorna quando devolvida. \\
+\hline
+\textbf{RF14:} Enviar resposta estruturada ao tutor & \textbf{RESPOSTA\_MENSAGEM} (\texttt{mensagem\_id}, \texttt{titulo}, \texttt{descricao}, \texttt{data\_criacao}) & Confirmar se o atendimento encerra na resposta do respondente ou permite réplicas encadeadas. \\
+\hline
+\textbf{RF15:} Submeter aviso para solicitação de autorização & \textbf{AUTORIZACAO\_AVISO}, \textbf{AVISO} (\texttt{status}) & Verificar se a submissão para análise bloqueia temporariamente a edição pelo autor. \\
+\hline
+\textbf{RF16:} Efetivar envio e publicação do aviso & \textbf{ENVIO}, \textbf{AVISO} (\texttt{status} publicado) & Confirmar se o sistema prevê agendamento de publicação para datas futuras. \\
+\hline
+\textbf{RF17:} Cancelar aviso em elaboração ou inviabilizado & \textbf{AVISO} (\texttt{status} cancelado) & Definir em quais estados do ciclo de vida o cancelamento é permitido. \\
+\hline
+\textbf{RF18:} Disponibilizar resposta oficial ao tutor & \textbf{RESPOSTA\_MENSAGEM}, \textbf{MENSAGEM} & Confirmar se o tutor recebe alerta imediato quando a resposta é disponibilizada. \\
+\hline
+\textbf{RF19:} Garantir consulta do aviso pelo público-alvo & \textbf{VISUALIZACAO}, \textbf{REACAO\_AVISO}, \textbf{COMENTARIO}, \textbf{NOTA}, \textbf{FREQUENCIA} & Confirmar a obrigatoriedade do registro de leitura/ciência para avisos críticos. \\
+\hline
+\end{longtable}

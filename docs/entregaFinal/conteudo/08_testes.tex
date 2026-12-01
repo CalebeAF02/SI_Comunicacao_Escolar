@@ -1,0 +1,135 @@
+\chapter{Verificação e testes}
+
+\section{Estratégia de verificação}
+
+Na etapa atual de concepção, a verificação proposta para o projeto combina análise estática dos artefatos com a especificação de cenários comportamentais para validação posterior:
+
+\begin{itemize}
+    \item \textbf{Inspeção de protótipos de interface:} confere campos, ações e fluxos de telas por perfil de usuário frente aos requisitos.
+    \item \textbf{Revisão de regras e modelo de dados:} confronta regras de negócio, permissões e vínculos com o MER, o DER e a matriz de rastreabilidade.
+    \item \textbf{Cenários BDD:} formaliza condições iniciais, ações e resultados esperados (\textit{Dado / Quando / Então}) para fluxos normais, desvios e exceções.
+    \item \textbf{Testes em sistema implementado (etapa futura):} execução em ambiente de teste com dados controlados para validar funcionalidades, interface móvel, permissões e persistência.
+\end{itemize}
+
+Cabe distinguir que: \textit{testes planejados} definem casos, entradas e resultados esperados a partir da especificação; \textit{testes executados} registram a rodada prática sobre protótipo ou sistema, com status e evidências. Aqui, todos os testes são \textit{planejados}.
+
+\section{Casos e cenários de teste}
+
+O Quadro~\ref{tab:casos-teste} reúne os casos de teste planejados cobrindo os cenários BDD especificados na Seção de cenários BDD.
+
+\begin{longtable}{|p{1.2cm}|p{2.0cm}|p{3.8cm}|p{4.0cm}|p{1.6cm}|p{2.0cm}|}
+\caption{Casos e cenários de teste planejados a partir dos cenários BDD e do slide complementar.} \label{tab:casos-teste} \\
+\hline
+\textbf{Teste} & \textbf{RF/BDD} & \textbf{Pré-condição/entrada} & \textbf{Resultado esperado} & \textbf{Situação} & \textbf{Evidência} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Teste} & \textbf{RF/BDD} & \textbf{Pré-condição/entrada} & \textbf{Resultado esperado} & \textbf{Situação} & \textbf{Evidência} \\
+\hline
+\endhead
+CT01 & RF01 / BDD01.1 & Tutor autenticado na Tela de envio de mensagem particular (Figura~\ref{fig:tela-envio-mensagem}); campos obrigatórios da mensagem preenchidos. & Mensagem registrada e encaminhada para a fila de triagem da escola. & Planejado & Não executada \\
+\hline
+CT02 & RF01 / BDD01.2 & Tutor na tela de criação de mensagem; envio acionado com um ou mais campos obrigatórios em branco. & Sistema exibe alerta de validação e bloqueia o envio até o preenchimento. & Planejado & Não executada \\
+\hline
+CT03 & RF02 / BDD02.1 & Emissor autenticado na Tela de criação de aviso (Figura~\ref{fig:tela-criacao-aviso}); título e descrição preenchidos e salvamento acionado. & Registro de \texttt{AVISO} salvo com sucesso e disponibilizado para as etapas seguintes. & Planejado & Não executada \\
+\hline
+CT04 & RF02 / BDD02.2 & Emissor redigindo um aviso; clique no botão de cancelar a edição. & Sistema descarta dados não salvos e retorna à tela anterior. & Planejado & Não executada \\
+\hline
+CT05 & RF03 / BDD03.1 & Emissor configurando aviso na Figura~\ref{fig:tela-criacao-aviso}; seleção de turmas específicas ou perfis de destinatários e aplicação da regra. & Público-alvo vinculado ao comunicado em \texttt{AVISO\_SEGMENTACAO}. & Planejado & Não executada \\
+\hline
+CT06 & RF03 / BDD03.2 & Emissor tenta salvar configuração de público sem selecionar nenhum grupo de destinatários. & Sistema exibe mensagem solicitando selecionar ao menos um grupo-alvo. & Planejado & Não executada \\
+\hline
+CT07 & RF04 / BDD04.1 & Emissor definindo distribuição de aviso; seleção de canais específicos (ex.: painel de avisos / WhatsApp) e confirmação. & Preferências de entrega registradas nos canais escolhidos. & Planejado & Não executada \\
+\hline
+CT08 & RF04 / BDD04.2 & Emissor tenta salvar configuração de envio sem selecionar canal de comunicação disponível. & Sistema emite aviso informando a necessidade de selecionar canais de comunicação. & Planejado & Não executada \\
+\hline
+CT09 & RF05 / BDD05.1 & Nova mensagem de tutor recebida; distribuidor na Tela de triagem de mensagens (Figura~\ref{fig:tela-triagem-mensagens}) analisa o teor e encaminha. & Mensagem passa a constar na fila de atendimento do setor ou respondente designado. & Planejado & Não executada \\
+\hline
+CT10 & RF05 / BDD05.2 & Mensagem recebida possui dados vagos que impedem identificar setor ou responsável; distribuidor tenta encaminhar. & Sistema permite ao distribuidor responder diretamente ao remetente informando a ocorrência. & Planejado & Não executada \\
+\hline
+CT11 & RF06 / BDD06.1 & Existe aviso pendente aguardando autorização; avaliador acessa painel na Tela de avaliação de avisos (Figura~\ref{fig:tela-avaliacao-aviso}) e abre solicitação. & Detalhes do aviso e opções de decisão (Aprovar ou Rejeitar) exibidos. & Planejado & Não executada \\
+\hline
+CT12 & RF06 / BDD06.2 & Avaliador tenta abrir solicitação de aviso já avaliada e encerrada por outro usuário. & Sistema informa que o item não está mais pendente de análise. & Planejado & Não executada \\
+\hline
+CT13 & RF07 / BDD07.1 & Avaliador registra decisão de autorização positiva (\textit{Sim}) para aviso pendente. & Sistema encaminha o aviso para a etapa de liberação e postagem. & Planejado & Não executada \\
+\hline
+CT14 & RF07 / BDD07.2 & Avaliador registra decisão de autorização negativa (\textit{Não}) para aviso avaliado. & Sistema desvia o fluxo para registro de inviabilidade e notificação do emissor. & Planejado & Não executada \\
+\hline
+CT15 & RF08 / BDD08.1 & Avaliador na Figura~\ref{fig:tela-avaliacao-aviso} preenche justificativa técnica e confirma rejeição do aviso. & Sistema salva status de inviabilidade (ex.: \texttt{RECUSADA}) com parecer e notifica o emissor. & Planejado & Não executada \\
+\hline
+CT16 & RF08 / BDD08.2 & Avaliador tenta rejeitar aviso sem preencher o campo de justificativa obrigatória. & Sistema bloqueia a ação de rejeição e exige o preenchimento do motivo. & Planejado & Não executada \\
+\hline
+CT17 & RF09 / BDD09.1 & Aviso autorizado pelo avaliador; sistema atualiza o status do comunicado. & Sistema emite comunicação formal de aprovação ao emissor para liberação da postagem. & Planejado & Não executada \\
+\hline
+CT18 & RF09 / BDD09.2 & Ocorre falha de comunicação na rede ao tentar emitir a notificação de aprovação ao emissor. & Sistema gera log de erro e permite nova tentativa de envio da notificação. & Planejado & Não executada \\
+\hline
+CT19 & RF10 / BDD10.1 & Emissor finalizando configuração do aviso na Figura~\ref{fig:tela-criacao-aviso}; informa \texttt{exige\_autorizacao} conforme normas da escola. & Fluxo direciona para validação prévia (\texttt{true}) ou dispensa conforme a regra informada. & Planejado & Não executada \\
+\hline
+CT20 & RF10 / BDD10.2 & Emissor deixa de responder ao critério de autorização prévia e tenta avançar no cadastro. & Sistema exibe alerta solicitando a definição do status de autorização. & Planejado & Não executada \\
+\hline
+CT21 & RF11 / BDD11.1 & Mensagem encaminhada à fila do respondente; respondente abre e lê o conteúdo da solicitação. & Sistema registra visualização da mensagem e início da avaliação de pertinência. & Planejado & Não executada \\
+\hline
+CT22 & RF11 / BDD11.2 & Respondente tenta acessar mensagem que foi cancelada pelo remetente. & Sistema exibe mensagem informando que o chamado foi encerrado. & Planejado & Não executada \\
+\hline
+CT23 & RF12 / BDD12.1 & Respondente verifica que a demanda é de sua competência e seleciona atendimento direto. & Sistema abre a interface de resposta ao tutor (Figura~\ref{fig:tela-resposta-mensagem}). & Planejado & Não executada \\
+\hline
+CT24 & RF12 / BDD12.2 & Respondente verifica que a mensagem caiu no setor incorreto e seleciona devolução. & Sistema envia a demanda de volta para a triagem. & Planejado & Não executada \\
+\hline
+CT25 & RF13 / BDD13.1 & Respondente aciona devolução da mensagem por incorreção de setor ou responsável. & Mensagem retorna automaticamente à triagem geral com status pendente de redistribuição. & Planejado & Não executada \\
+\hline
+CT26 & RF13 / BDD13.2 & Triagem está temporariamente indisponível no momento da devolução da mensagem. & Sistema armazena a solicitação em fila de segurança e notifica o administrador. & Planejado & Não executada \\
+\hline
+CT27 & RF14 / BDD14.1 & Respondente na Tela de resposta de mensagem (Figura~\ref{fig:tela-resposta-mensagem}) preenche resposta oficial e clica em enviar. & Resposta definitiva registrada, status atualizado (ex.: \texttt{RESPONDIDO}) e disponibilizada ao tutor. & Planejado & Não executada \\
+\hline
+CT28 & RF14 / BDD14.2 & Respondente tenta enviar resposta com o texto em branco. & Sistema bloqueia o envio e informa que o campo de resposta é obrigatório. & Planejado & Não executada \\
+\hline
+CT29 & RF15 / BDD15.1 & Aviso requer validação prévia; emissor clica em submeter para autorização na Figura~\ref{fig:tela-criacao-aviso}. & Sistema registra o \texttt{AVISO} e o encaminha para a fila de análise do avaliador. & Planejado & Não executada \\
+\hline
+CT30 & RF15 / BDD15.2 & Emissor tenta solicitar autorização para rascunho corrompido ou inconsistente. & Sistema cancela o envio e aponta as inconsistências nos dados do aviso. & Planejado & Não executada \\
+\hline
+CT31 & RF16 / BDD16.1 & Aviso aprovado pelo avaliador ou dispensado de autorização; emissor confirma a postagem. & Sistema publica o comunicado nos canais selecionados e o disponibiliza aos destinatários. & Planejado & Não executada \\
+\hline
+CT32 & RF16 / BDD16.2 & Falha de conexão com os canais de envio ocorre no momento da publicação do aviso. & Sistema armazena o aviso em fila de reenvio automático e alerta o suporte. & Planejado & Não executada \\
+\hline
+CT33 & RF17 / BDD17.1 & Emissor decide encerrar aviso em rascunho ou recusado e aciona o cancelamento. & Sistema encerra o fluxo operacional e arquiva o registro definitivamente. & Planejado & Não executada \\
+\hline
+CT34 & RF17 / BDD17.2 & Emissor tenta cancelar um aviso que já foi totalmente publicado. & Sistema bloqueia cancelamento direto, informa restrição e exige retificação. & Planejado & Não executada \\
+\hline
+CT35 & RF18 / BDD18.1 & Escola enviou resposta à demanda do tutor; tutor acessa seu perfil e abre a aba de mensagens. & Sistema exibe a resposta oficial enviada pelo respondente. & Planejado & Não executada \\
+\hline
+CT36 & RF18 / BDD18.2 & Tutor consulta o histórico do chamado antes de haver resposta da escola. & Sistema exibe o chamado com status pendente de atendimento. & Planejado & Não executada \\
+\hline
+CT37 & RF19 / BDD19.1 & Aviso aprovado e publicado para o público-alvo do usuário; destinatário acessa o Mural de avisos (Figura~\ref{fig:tela-mural-avisos}). & Comunicado exibido no feed do destinatário e leitura com data/hora registrada em \texttt{VISUALIZACAO}. & Planejado & Não executada \\
+\hline
+CT38 & RF19 / BDD19.2 & Usuário pertence a grupo distinto do público-alvo do aviso; acessa o mural de comunicados. & Sistema oculta o aviso da visualização desse usuário. & Planejado & Não executada \\
+\hline
+CT39 & RNF01 / BDD20.1 & Usuário autenticado acessa a aplicação em dispositivo móvel, navega pelo mural e recebe nova notificação. & Interface ajusta-se à tela móvel e exibe a notificação de forma oportuna. & Planejado & Não executada \\
+\hline
+CT40 & RNF01 / BDD20.2 & Usuário acessa a aplicação em resolução reduzida de smartphone e abre formulários de aviso ou resposta. & Campos e botões permanecem legíveis e operáveis sem sobreposição. & Planejado & Não executada \\
+\hline
+CT41 & RNF02 / BDD21.1 & Usuário autenticado com perfil de professor vinculado apenas à turma A consulta dados acadêmicos. & Sistema exibe apenas dados dos alunos da turma A e bloqueia demais turmas. & Planejado & Não executada \\
+\hline
+CT42 & RNF02 / BDD21.2 & Usuário com perfil de aluno ou responsável (\texttt{criar\_aviso = false}, \texttt{aval\_aviso = false}) tenta criar/aprovar aviso ou acessar aluno sem vínculo. & Sistema bloqueia a operação e exibe alerta de permissão insuficiente. & Planejado & Não executada \\
+\hline
+CT43 & RNF03 / BDD22.1 & Aviso passou por criação, aprovação, publicação e leitura; emissor ou avaliador consulta histórico e acompanhamento. & Status de moderação e registros de entrega e leitura refletem fielmente as ações. & Planejado & Não executada \\
+\hline
+CT44 & RNF03 / BDD22.2 & Solicitação de tutor foi redistribuída e respondida pelo setor competente; histórico é consultado. & Registro mantém a sequência íntegra e atualizada das movimentações e da resposta final. & Planejado & Não executada \\
+\hline
+CT45 & RNF04 / BDD23.1 & Aviso categorizado e agendado conforme calendário escolar para turma específica; destinatário acessa no período vigente. & Aviso exibido com sua categoria dentro do intervalo válido do calendário. & Planejado & Não executada \\
+\hline
+CT46 & RNF04 / BDD23.2 & Aviso possui data de validade expirada no calendário escolar; destinatário acessa o mural de avisos ativos. & Comunicado expirado não é exibido como aviso vigente no mural principal. & Planejado & Não executada \\
+\hline
+CT47 & RNF05 / BDD24.1 & Usuário preenche formulário de cadastro de aviso ou envio de mensagem na interface. & Sistema exige apenas dados necessários à finalidade de comunicação, atendimento ou vínculo. & Planejado & Não executada \\
+\hline
+CT48 & RNF05 / BDD24.2 & Estrutura de dados persistida para comunicação e acompanhamento escolar é auditada quanto à finalidade. & Nenhum dado pessoal supérfluo ou fora do escopo escolar é coletado ou armazenado. & Planejado & Não executada \\
+\hline
+\end{longtable}
+
+\section{Resultados e pendências}
+
+Este capítulo constitui uma \textbf{especificação de testes planejados} elaborada a partir dos requisitos, histórias de usuário, cenários BDD, protótipos de interface e modelo de dados; \textbf{não houve execução prática nem validação dinâmica sobre um sistema implementado}, de modo que os resultados de execução e evidências empíricas não constam nesta versão do plano.
+
+\begin{itemize}
+    \item \textbf{Na validação organizacional e de regras:} permanecem sujeitas à confirmação formal junto à instituição escolar as categorias que exigem aprovação prévia, as regras de agendamento/expiração no calendário escolar, os canais externos efetivamente integrados e a dinâmica de resposta/réplica em mensagens.
+    \item \textbf{Na implementação e execução:} a realização dos casos de teste \texttt{CT01} a \texttt{CT48} e a coleta de evidências (capturas de tela, registros de log e verificações de banco de dados) ficam condicionadas ao desenvolvimento e à disponibilização do ambiente de teste do sistema.
+\end{itemize}

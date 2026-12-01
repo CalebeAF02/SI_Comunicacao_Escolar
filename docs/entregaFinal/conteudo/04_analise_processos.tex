@@ -1,0 +1,65 @@
+\chapter{Análise dos processos}
+
+\section{Processo atual — BPMN AS-IS}
+
+O processo atual de comunicação escolar foi modelado em BPMN (Figura~\ref{fig:bpmn-asis}) para retratar como a divulgação de avisos ocorre na ausência de uma plataforma centralizada e de mecanismos nativos de confirmação de entrega.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{../../assets/diagram_as_is.png}
+    \caption{Diagrama BPMN do processo atual (AS-IS) de comunicação escolar.}
+    \label{fig:bpmn-asis}
+\end{figure}
+
+O fluxo atual apresenta a seguinte estrutura:
+
+\begin{itemize}
+    \item \textbf{Atores (raias):} o processo divide-se em duas raias: \textbf{Responsável pelo aviso} (quem elabora e propaga o comunicado) e \textbf{Destinatário} (quem recebe o aviso pelos canais utilizados).
+    \item \textbf{Atividades e decisões:} a partir do evento de \textit{Início}, o \textit{Responsável pelo aviso} executa \textit{Cria o aviso e divulga-o nos quadros de aviso da escola}, enviando fluxo de mensagem ao \textit{Destinatário}. Em seguida, o gateway exclusivo \textit{Possui garantia de que todos receberam o aviso?} avalia o alcance: se \textit{Sim}, o fluxo encerra no evento de fim; se \textit{Não}, o responsável \textit{Posta nos grupos de mensagens} (com novo envio de mensagem ao destinatário) e passa por uma segunda decisão \textit{Possui garantia de que todos receberam o aviso?}. Caso ainda seja \textit{Não}, \textit{Avisa nas salas de aula} (com novo fluxo de mensagem ao destinatário) e avalia novamente em \textit{Possui garantia de que todos receberam o aviso?}. Persistindo a ausência de garantia (\textit{Não}), o responsável \textit{Pede para as pessoas avisarem ao demais} antes de alcançar o evento de fim. Na raia inferior, o \textit{Destinatário} apenas \textit{Recebe o aviso} e encerra seu fluxo.
+    \item \textbf{Entradas e saídas:} entram no processo a necessidade de comunicar um aviso e seu conteúdo; saem do processo a divulgação escalonada por quadros físicos, grupos de mensagens, avisos em sala e repasse interpessoal, além do recebimento não rastreado pelo destinatário.
+    \item \textbf{Problemas identificados:} o fluxo revela escalonamento manual por múltiplos meios na tentativa de suprir a falta de garantia de recebimento, retrabalho operacional, ausência de aprovação formal prévia antes da divulgação, falta de segmentação precisa por público, propagação informal via terceiros sem controle de integridade/relevância e inexistência de canal bidirecional estruturado para atendimento.
+\end{itemize}
+
+\section{Problemas e oportunidades de melhoria}
+
+O Quadro~\ref{tab:melhorias-processo} correlaciona os problemas observados nas etapas do processo atual (AS-IS) aos seus impactos na rotina escolar e às melhorias incorporadas na evolução para o processo proposto (TO-BE).
+
+\begin{longtable}{|p{3.0cm}|p{3.8cm}|p{3.8cm}|p{4.2cm}|}
+\caption{Correlação entre problemas do processo AS-IS, impactos e melhorias propostas no processo TO-BE.} \label{tab:melhorias-processo} \\
+\hline
+\textbf{Etapa do processo} & \textbf{Problema identificado (AS-IS)} & \textbf{Impacto} & \textbf{Melhoria proposta (TO-BE)} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Etapa do processo} & \textbf{Problema identificado (AS-IS)} & \textbf{Impacto} & \textbf{Melhoria proposta (TO-BE)} \\
+\hline
+\endhead
+Criação e direcionamento do aviso & O aviso é criado e já divulgado diretamente no quadro de avisos da escola, sem definição estruturada prévia de público ou canais adequados e sem validação formal. & Exposição precoce ou irrelevante, ausência de governança sobre o conteúdo e necessidade de refazer a divulgação em outros meios quando o alcance é insuficiente. & Estruturar a criação em \textit{Criar o aviso ou comunicado}, \textit{Selecionar o público} e \textit{Selecionar os canais}, passando por \textit{Precisa de autorização?} com avaliação do \textit{Avaliador} (\textit{Avaliar a solicitação}, \textit{Comunicar aprovação} ou \textit{Comunicar a inviabilidade do aviso de forma motivada}, podendo chegar a \textit{Cancelar o aviso}). \\
+\hline
+Escalonamento entre canais e propagação informal & Diante da incerteza de alcance (\textit{Possui garantia de que todos receberam o aviso?}), o responsável replica manualmente em grupos de mensagens, avisa em salas de aula e pede que outras pessoas avisem aos demais. & Alto retrabalho, sobrecarga de mensagens, perda de avisos em grupos, dependência de presença física ou de repasse informal sujeito a ruído e perda de contexto. & Substituir o escalonamento manual em cascata pela publicação centralizada e segmentada em \textit{Enviar e/ou postar o aviso}, direcionando o comunicado aos \textit{Destinatários} pertinentes sem repasse informal por terceiros. \\
+\hline
+Recepção e ciência pelo destinatário & O \textit{Destinatário} apenas \textit{Recebe o aviso} de forma passiva por diferentes meios, sem mecanismo estruturado para registrar recebimento/leitura ou verificar o alcance completo. & Incerteza da escola sobre quem recebeu ou tomou ciência do aviso e dificuldade de acompanhamento por responsáveis com rotinas de trabalho. & Centralizar o recebimento em \textit{Receber o aviso, comunicado ou resposta} dentro da plataforma, associando a entrega ao público selecionado e viabilizando acompanhamento mais organizado da comunicação. \\
+\hline
+Comunicação e atendimento de demandas & Ausência de fluxo formal no processo atual para que responsáveis/tutores enviem mensagens à escola e recebam retorno documentado. & Trocas informais ou fragmentadas, ligações ou idas presenciais à escola e demora ou perda no direcionamento de dúvidas e solicitações. & Instituir fluxo formal iniciado pelo \textit{Tutor de aluno} (\textit{Criar uma mensagem} e \textit{Enviar a mensagem}), triado pelo \textit{Avaliador} (\textit{Distribuir a mensagem para o responsável}), avaliado pelo \textit{Respondente} (\textit{Avaliar a mensagem} e \textit{O respondente está correto?}, podendo \textit{Devolver a mensagem para redistribuição} ou \textit{Responder a mensagem}) e recebido em \textit{Receber resposta da menssagem}. \\
+\hline
+\end{longtable}
+
+\section{Processo proposto — TO-BE}
+
+O processo proposto (Figura~\ref{fig:bpmn-tobe}) reorganiza a comunicação escolar em cinco raias — \textbf{Tutor de aluno}, \textbf{Respondente (direção, coordenação, professor)}, \textbf{Avaliador (direção, coordenação, secretaria)}, \textbf{Emissor do aviso (direção, coordenação, professor)} e \textbf{Destinatários (tutor, comunidade escolar)} — substituindo o escalonamento manual e informal do AS-IS por fluxos definidos de publicação, moderação e atendimento.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{../../assets/diagrama_processo_v3.png}
+    \caption{Diagrama BPMN do processo proposto (TO-BE) de comunicação escolar.}
+    \label{fig:bpmn-tobe}
+\end{figure}
+
+A evolução em relação ao cenário atual ocorre por meio de dois fluxos, detalhados a seguir:
+
+\begin{itemize}
+    \item \textbf{Emissão, moderação e publicação de avisos:} o \textit{Emissor do aviso} executa \textit{Criar o aviso ou comunicado}, \textit{Selecionar o público} e \textit{Selecionar os canais}. No gateway \textit{Precisa de autorização?}, se a resposta for \textit{Sim}, o fluxo segue para \textit{Solicitar a autorização} ao \textit{Avaliador}, que realiza \textit{Avaliar a solicitação} e decide em \textit{Autorizou?}. Se \textit{Não}, o avaliador executa \textit{Comunicar a inviabilidade do aviso de forma motivada}, permitindo ao emissor \textit{Cancelar o aviso} e encerrar. Se \textit{Sim}, o avaliador executa \textit{Comunicar aprovação} (ou, quando a autorização prévia não é exigida, o emissor segue direto), viabilizando \textit{Enviar e/ou postar o aviso} para que os \textit{Destinatários} executem \textit{Receber o aviso, comunicado ou resposta}.
+    \item \textbf{Envio, triagem e resposta de mensagens:} o \textit{Tutor de aluno} realiza \textit{Criar uma mensagem} e \textit{Enviar a mensagem}, que chega ao \textit{Avaliador} para \textit{Distribuir a mensagem para o responsável}. Na raia do \textit{Respondente}, ocorre \textit{Avaliar a mensagem} seguida do gateway \textit{O respondente está correto?}. Se \textit{Não}, o fluxo executa \textit{Devolver a mensagem para redistribuição} ao avaliador; se \textit{Sim}, o respondente executa \textit{Responder a mensagem}, fazendo com que o tutor realize \textit{Receber resposta da menssagem} e encerre o ciclo.
+\end{itemize}
+
+Em vez de repetir avisos em quadros físicos, grupos de mensagens, salas de aula e repasses informais sempre que falta garantia de recebimento, a escola passa a contar com validação prévia quando necessária, direcionamento por público e canais e um canal estruturado de atendimento com retorno rastreável.

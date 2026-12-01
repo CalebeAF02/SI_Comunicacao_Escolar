@@ -1,0 +1,276 @@
+\chapter{Especificação dos requisitos}
+
+\section{Origem e rastreabilidade dos requisitos}
+
+A especificação dos requisitos consolida as demandas levantadas no diagnóstico do cenário atual, no mapeamento de stakeholders, na visão sistêmica e na modelagem dos processos da solução, estabelecendo a rastreabilidade entre origem ou evidência, necessidade, requisito, classificação (funcional ou não funcional) e forma de verificação para orientar a concepção do sistema de quadro digital de avisos.
+
+\begin{longtable}{|p{1.1cm}|p{2.5cm}|p{2.8cm}|p{3.4cm}|p{1.6cm}|p{3.0cm}|}
+\caption{Matriz de origem e rastreabilidade dos requisitos funcionais.} \label{tab:requisitos-funcionais} \\
+\hline
+\textbf{ID} & \textbf{Origem / evidência} & \textbf{Necessidade} & \textbf{Requisito} & \textbf{Tipo} & \textbf{Como verificar?} \\
+\hline
+\endfirsthead
+\hline
+\textbf{ID} & \textbf{Origem / evidência} & \textbf{Necessidade} & \textbf{Requisito} & \textbf{Tipo} & \textbf{Como verificar?} \\
+\hline
+\endhead
+RF01 & BPMN: Criar uma mensagem & Permitir que o tutor inicie o fluxo redigindo e registrando uma mensagem particular para a escola. & O sistema deve permitir que o tutor crie e envie uma mensagem com o conteúdo da demanda particular. & Funcional & Acessar o perfil de tutor, criar uma nova mensagem preenchendo os campos obrigatórios e enviá-la, verificando o registro de envio. \\
+\hline
+RF02 & BPMN: Criar o aviso ou comunicado & Permitir que os emissores registrem comunicados escolares preenchendo as informações e o conteúdo. & O sistema deve permitir que o emissor crie e salve um aviso ou comunicado institucional. & Funcional & Preencher os campos da tela de criação de aviso, salvar e conferir se o registro foi gerado corretamente. \\
+\hline
+RF03 & BPMN: Selecionar o público & Permitir direcionar o comunicado exatamente para os grupos ou salas de interesse. & O sistema deve permitir a seleção do público-alvo (tutores, alunos, turmas ou professores) para o aviso. & Funcional & Selecionar diferentes filtros de público na criação de aviso e verificar se a restrição de visualização é aplicada. \\
+\hline
+RF04 & BPMN: Selecionar os canais & Garantir que o aviso seja transmitido pelas vias adequadas. & O sistema deve permitir a seleção dos canais de divulgação do comunicado. & Funcional & Escolher canais específicos e validar se a configuração de entrega é registrada. \\
+\hline
+RF05 & BPMN: Distribuir a mensagem para o responsável & Encaminhar a mensagem criada pelo tutor ao setor competente (direção, coordenação ou professor). & O sistema deve permitir direcionar e distribuir a mensagem recebida para a fila do respondente adequado. & Funcional & Enviar uma mensagem como tutor e verificar se ela aparece na fila de distribuição para que o distribuidor encaminhe ao respondente correspondente. \\
+\hline
+RF06 & BPMN: Avaliar a solicitação & Permitir que o avaliador analise o pedido de publicação do aviso. & O sistema deve permitir que o avaliador visualize e avalie a solicitação de divulgação de um aviso. & Funcional & Acessar o painel do avaliador, abrir uma solicitação pendente de aviso e verificar as opções de decisão disponíveis. \\
+\hline
+RF07 & BPMN: Decisão Autorizou? (Sim/Não) & Verificar se o aviso foi aprovado pelo avaliador para seguir no fluxo. & O sistema deve direcionar o fluxo do aviso conforme o resultado da decisão de autorização (Sim/Não). & Funcional & Testar a aprovação e a rejeição de um aviso e verificar se o sistema encaminha corretamente para o próximo passo correspondente. \\
+\hline
+RF08 & BPMN: Comunicar a inviabilidade do aviso de forma motivada & Justificar e registrar a rejeição de avisos inviáveis para o emissor. & O sistema deve permitir registrar o motivo da inviabilidade e notificar o emissor sobre o indeferimento. & Funcional & Rejeitar um aviso informando uma justificativa e verificar se o status de inviabilidade é salvo e o emissor notificado. \\
+\hline
+RF09 & BPMN: Comunicar aprovação & Informar formalmente ao emissor que o aviso foi liberado. & O sistema deve emitir uma comunicação de aprovação para o emissor prosseguir com a postagem. & Funcional & Aprovar um aviso que requer autorização e verificar se a liberação é comunicada ao emissor. \\
+\hline
+RF10 & BPMN: Decisão Precisa de autorização? & Validar se o aviso gerado necessita de validação prévia antes de ser postado. & O sistema deve perguntar ao emissor do aviso se o aviso requer autorização. As regras sobre o que depende ou não de autorização são definidas pela escola em documento próprio e os emissores são obrigados a seguí-las. & Funcional & Submeter um aviso que exige aprovação e outro que dispensa, comprovando o desvio correto no fluxo. \\
+\hline
+RF11 & BPMN: Avaliar a mensagem & Permitir que o respondente analise a mensagem recebida do tutor e verifique a pertinência. & O sistema deve permitir que o respondente avalie a mensagem recebida do tutor. & Funcional & Abrir uma mensagem recebida na visão do respondente e registrar a avaliação inicial. \\
+\hline
+RF12 & BPMN: O respondente está correto? (Sim/Não) & Direcionar a mensagem para quem de direito ou devolvê-la caso tenha caído no setor errado. & O sistema deve permitir que o respondente responda diretamente (se correto) ou devolva a mensagem para redistribuição (se incorreto). & Funcional & Testar a devolução de uma mensagem para redistribuição e o atendimento direto, validando os desvios. \\
+\hline
+RF13 & BPMN: Devolver a mensagem para redistribuição & Reencaminhar a mensagem ao fluxo de triagem quando o respondente inicial não for o responsável. & O sistema deve retornar a mensagem para a fila de distribuição geral caso o respondente não seja o correto. & Funcional & Acionar a opção de devolução de mensagem e verificar se ela retorna para o painel de triagem. \\
+\hline
+RF14 & BPMN: Responder mensagem & Permitir que o respondente redija e envie a resposta definitiva ao tutor. & O sistema deve permitir ao respondente enviar a resposta estruturada para o tutor solicitante. & Funcional & Responder a uma mensagem como respondente e verificar se o conteúdo é entregue ao tutor. \\
+\hline
+RF15 & BPMN: Solicitar a autorização & Enviar o aviso para a fila de análise do avaliador quando necessário. & O sistema deve permitir submeter o aviso para a etapa de solicitação de autorização. & Funcional & Solicitar autorização para um aviso e checar se o item é encaminhado ao painel do avaliador. \\
+\hline
+RF16 & BPMN: Enviar e/ou postar o aviso & Publicar oficialmente o comunicado nos canais selecionados. & O sistema deve efetivar o envio e a publicação do aviso aprovado ou dispensado de autorização. & Funcional & Concluir o envio de um aviso e verificar se ele é disponibilizado com sucesso. \\
+\hline
+RF17 & BPMN: Cancelar o aviso & Interromper permanentemente o ciclo de um aviso que não será mais publicado. & O sistema deve permitir que o emissor cancele um aviso em elaboração ou inviabilizado. & Funcional & Acionar o cancelamento de um aviso e confirmar o encerramento do seu fluxo operacional. \\
+\hline
+RF18 & BPMN: Receber resposta da mensagem & Permitir que o tutor visualize a devolutiva enviada pela escola. & O sistema deve disponibilizar ao tutor a resposta oficial enviada pelo respondente. & Funcional & Acessar o perfil do tutor após a resposta e verificar a visualização da mensagem respondida. \\
+\hline
+RF19 & BPMN: Receber o aviso, comunicado ou resposta & Garantir que o público-alvo destinatário acesse o comunicado final divulgado. & O sistema deve disponibilizar o aviso publicado para consulta dos destinatários pertencentes ao público selecionado. & Funcional & Entrar com uma conta de destinatário e validar a recepção e visualização correta do aviso postado. \\
+\hline
+RNF01 & Seção 2.3 (Restrições e limitações); Seção 3.1 (Interfaces) & Garantir acesso ágil e notificações oportunas para a comunidade escolar, especialmente responsáveis em deslocamento ou rotina de trabalho. & A interface da aplicação deve priorizar o uso em dispositivos móveis e suportar mecanismos eficientes de notificação para novos avisos e respostas. & Não funcional & Testar a visualização, navegação e recebimento de notificações em telas de dispositivos móveis de diferentes tamanhos. \\
+\hline
+RNF02 & Seção 2.3 (Restrições e limitações); Seção 3.2 (Tabela~\ref{tab:ppdt}) & Impedir acessos indevidos a dados acadêmicos e ações de publicação ou aprovação de avisos fora do perfil autorizado. & O sistema deve aplicar controle de acesso baseado em perfil e vínculo institucional (direção, coordenação, secretaria, professores, alunos e responsáveis/tutores), restringindo consulta de dados, postagem e aprovação de avisos. & Não funcional & Executar testes de permissão com contas de cada perfil tentando acessar dados de outras turmas/alunos, postar ou aprovar avisos sem autorização. \\
+\hline
+RNF03 & Seção 3.3 (Quadro~\ref{tab:dicd}); Seção 4.2 (Quadro~\ref{tab:melhorias-processo}) & Assegurar confiabilidade na comunicação e evitar decisões baseadas em informações desatualizadas, incompletas ou sem ciência. & O sistema deve manter os registros de avisos, status de aprovação, respostas e eventos de entrega/leitura consistentes, íntegros e atualizados ao longo do fluxo. & Não funcional & Simular criação, moderação, leitura e resposta de registros e conferir se os estados e contagens permanecem coerentes e íntegros. \\
+\hline
+RNF04 & Seção 2.3 (Premissas e restrições); Seção 3.3 (Quadro~\ref{tab:dicd}) & Evitar sobrecarga de notificações e ruído de comunicação que comprometam a atenção aos avisos relevantes. & A apresentação e o envio de avisos devem respeitar critérios de relevância, categorização, segmentação por público e alinhamento ao calendário escolar. & Não funcional & Validar na interface e na lógica de exibição se avisos segmentados e datados aparecem apenas para o público e o período correspondentes. \\
+\hline
+RNF05 & Seção 3.3 (Dados, informação, conhecimento e decisão) & Coletar apenas os dados necessários à finalidade da comunicação e do acompanhamento escolar. & O sistema deve restringir a coleta e o armazenamento de dados ao estritamente necessário para o funcionamento dos fluxos de avisos, consulta autorizada e atendimento. & Não funcional & Inspecionar os campos exigidos nos formulários e entidades de dados e verificar se cada campo possui finalidade definida no escopo do sistema. \\
+\hline
+\end{longtable}
+
+\section{Requisitos funcionais e não funcionais}
+
+Para priorizar a concepção inicial do sistema, devem ser selecionados requisitos funcionais e requisitos não funcionais que cubram o núcleo operacional do quadro digital de avisos e do canal de atendimento, preservando as regras de negócio, permissões por perfil e restrições já estabelecidas no projeto. Os demais requisitos da matriz permanecem registrados para etapas subsequentes de evolução da solução. Recomenda-se a priorização dos seguinte requisito:
+
+\subsection{Requisitos funcionais priorizáveis}
+
+\begin{itemize}
+
+    \item \textbf{RF01 — Criar uma mensagem:} permite que o tutor do aluno redija e envie uma mensagem com o conteúdo de dúvida, justificativa ou solicitação particular para a escola. \textit{Regras e restrições:} o envio deve ocorrer dentro do escopo de comunicação entre responsáveis/alunos e a escola, sem alterar os fluxos internos da secretaria.
+    
+    \item \textbf{RF02 — Criar o aviso ou comunicado:} permite que o emissor redija e salve um aviso ou comunicado institucional contendo as informações e o conteúdo necessários. \textit{Regras e restrições:} somente funcionários da escola podem criar e postar avisos, devendo respeitar as diretrizes institucionais, o calendário escolar e a pertinência do conteúdo para evitar ruído e sobrecarga de mensagens.
+    
+    \item \textbf{RF03 — Selecionar o público:} permite definir o público-alvo do aviso (como tutores, alunos, turmas ou professores) antes da divulgação. \textit{Regras e restrições:} a segmentação deve restringir a visualização aos destinatários pertinentes e respeitar a segregação de acesso por perfil e vínculo institucional.
+    
+    \item \textbf{RF06 / RF07 — Avaliar a solicitação e direcionar por decisão de autorização:} permite ao avaliador analisar a solicitação de divulgação de um aviso e direcionar o fluxo conforme a decisão de autorização (\textit{Sim} ou \textit{Não}). \textit{Regras e restrições:} somente direção, coordenação e secretaria podem aprovar avisos, cabendo a elas validar a adequação do comunicado antes da publicação e registrar motivação quando houver inviabilidade.
+    
+    \item \textbf{RF15 — Solicitar a autorização:} permite encaminhar o aviso elaborado para a fila de análise do avaliador quando a autorização prévia for aplicável. \textit{Regras e restrições:} a obrigatoriedade de moderação prévia segue as regras definidas pela escola em documento próprio ou, na modelagem inicial, a validação prévia quando exigida pela categoria/diretriz institucional.
+    
+    \item \textbf{RF16 — Enviar e/ou postar o aviso:} efetiva a publicação e o envio do aviso pelos canais selecionados após a aprovação ou quando dispensado de autorização prévia. \textit{Regras e restrições:} a publicação não deve depender de integração com sistemas administrativos, financeiros, de gestão de funcionários ou de matrículas, nem substituir os processos pedagógicos vigentes.
+    
+    \item \textbf{RF19 — Receber o aviso, comunicado ou resposta:} disponibiliza o comunicado publicado para consulta e recepção pelos destinatários pertencentes ao público selecionado. \textit{Regras e restrições:} cada usuário visualiza apenas os conteúdos autorizados para seu perfil e vínculo (alunos acessam apenas os próprios dados; responsáveis/tutores acessam dados de seus tutelados; professores acessam dados de suas turmas).
+    
+    \item \textbf{RF05 / RF14 — Distribuir a mensagem e responder ao tutor:} permite encaminhar a mensagem recebida do tutor ao respondente adequado (direção, coordenação ou professor) e viabiliza o envio da resposta oficial ao solicitante. \textit{Regras e restrições:} o atendimento deve respeitar a competência de cada perfil e manter o histórico registrado de forma organizada e tempestiva.
+\end{itemize}
+
+\subsection{Requisitos não funcionais priorizáveis}
+
+\begin{itemize}
+    \item \textbf{RNF01 — Priorização mobile e notificações:} a interface da aplicação deve priorizar o uso em dispositivos móveis e suportar mecanismos eficientes de notificação para novos avisos e respostas. \textit{Regras e restrições:} a entrega deve buscar tempestividade e relevância, evitando excesso de notificações e atendendo responsáveis com rotinas de trabalho ou deslocamento.
+    
+    \item \textbf{RNF02 — Controle de acesso baseado em perfil e vínculo:} o sistema deve impor segregação estrita de acesso, leitura, postagem e aprovação conforme o perfil e o vínculo institucional (direção, coordenação, secretaria, professores, alunos e responsáveis/tutores). \textit{Regras e restrições:} direção e coordenação acessam todos os dados; a secretaria acessa notas e frequências de todos os alunos; professores acessam apenas suas turmas; alunos acessam apenas seus próprios dados; responsáveis/tutores acessam dados de seus tutelados; apenas funcionários postam avisos; e somente direção, coordenação e secretaria aprovam comunicados.
+    
+    \item \textbf{RNF03 — Consistência, integridade e atualidade dos registros:} o sistema deve manter os registros de avisos, status de autorização, respostas e eventos de entrega/leitura consistentes, íntegros e atualizados ao longo do fluxo. \textit{Regras e restrições:} a coerência dos dados é condição para reduzir incertezas de recebimento e evitar decisões apoiadas em informações desatualizadas, incompletas ou inconsistentes.
+\end{itemize}
+
+\section{Histórias de usuário}
+
+As histórias de usuário integram papéis, objetivos e benefícios para expressar necessidades e condições de qualidade de forma compreensível e verificável, conectando-se diretamente aos requisitos da matriz e preparando a definição dos cenários comportamentais da subseção seguinte. O Quadro~\ref{tab:historias-usuario} consolida as histórias correspondentes aos dezenove requisitos funcionais e aos cinco requisitos não funcionais da matriz.
+
+\begin{longtable}{|p{3.8cm}|p{1.8cm}|p{4.2cm}|p{4.8cm}|}
+\caption{Histórias de usuário vinculadas aos requisitos funcionais e não funcionais da matriz.} \label{tab:historias-usuario} \\
+\hline
+\textbf{História} & \textbf{Requisito} & \textbf{Descrição} & \textbf{Critério de aceitação} \\
+\hline
+\endfirsthead
+\hline
+\textbf{História} & \textbf{Requisito} & \textbf{Descrição} & \textbf{Critério de aceitação} \\
+\hline
+\endhead
+Como tutor, quero criar e enviar uma mensagem com o conteúdo da demanda particular para a escola, para iniciar o atendimento de minhas solicitações. & RF01 & Inicia o fluxo de atendimento particular permitindo que o tutor redija e submeta sua mensagem à escola. & Mensagem enviada com campos obrigatórios preenchidos é registrada e encaminhada para triagem; campos obrigatórios vazios bloqueiam o envio e exibem alerta de validação. \\
+\hline
+Como emissor, quero criar e salvar um aviso ou comunicado institucional, para formalizar informações direcionadas à comunidade escolar. & RF02 & Registra o conteúdo e os dados iniciais de um aviso ou comunicado institucional para as etapas seguintes. & Registro salvo com título e texto fica disponível nas próximas etapas; o cancelamento da edição descarta dados não salvos e retorna à tela anterior. \\
+\hline
+Como emissor, quero selecionar o público-alvo para o aviso, para garantir que o comunicado atinja exatamente os grupos de interesse. & RF03 & Associa o aviso a grupos ou salas específicos (tutores, alunos, turmas ou professores). & Filtros selecionados vinculam o público-alvo à visualização do aviso; tentativa de salvar sem selecionar ao menos um grupo-alvo exibe solicitação de seleção. \\
+\hline
+Como emissor, quero selecionar os canais de divulgação do comunicado, para garantir que a mensagem seja transmitida pelas vias adequadas. & RF04 & Define e registra os canais pelos quais o comunicado será entregue. & Canais escolhidos ficam registrados na configuração de entrega; ausência de seleção de canal impede o salvamento e emite aviso correspondente. \\
+\hline
+Como distribuidor, quero direcionar e distribuir a mensagem recebida para a fila do respondente adequado, para que o setor competente realize o atendimento. & RF05 & Encaminha a mensagem recebida do tutor à fila do respondente correspondente ou trata casos sem definição clara de setor. & Mensagem encaminhada aparece na fila do respondente designado; mensagens com dados vagos permitem resposta direta do distribuidor informando a ocorrência. \\
+\hline
+Como avaliador, quero visualizar e avaliar a solicitação de divulgação de um aviso, para analisar o pedido de publicação. & RF06 & Abre e analisa uma solicitação de aviso pendente de autorização no painel do avaliador. & Solicitação pendente exibe detalhes e opções de decisão (aprovar ou rejeitar); item já avaliado e encerrado informa que não está mais pendente de análise. \\
+\hline
+Como sistema, quero direcionar o fluxo do aviso conforme o resultado da decisão de autorização, para seguir o caminho correto (Sim/Não). & RF07 & Encaminha o aviso para a etapa subsequente de acordo com a decisão registrada de autorização. & Decisão positiva encaminha para liberação e postagem; decisão negativa desvia para registro de inviabilidade e notificação do emissor. \\
+\hline
+Como avaliador, quero registrar o motivo da inviabilidade e notificar o emissor sobre o indeferimento. & RF08 & Registra a justificativa de recusa de um aviso inviável e informa o emissor. & Recusa com justificativa salva o status de inviabilidade e notifica o emissor; recusa sem justificativa obrigatória bloqueia a ação e exige o motivo. \\
+\hline
+Como sistema, quero emitir uma comunicação de aprovação para o emissor prosseguir com a postagem, para oficializar a liberação do aviso. & RF09 & Notifica formalmente o emissor quando o aviso é autorizado pelo avaliador. & Aprovação atualiza o status e emite aviso formal de liberação ao emissor; falha de rede registra erro e permite nova tentativa de notificação. \\
+\hline
+Como emissor, quero indicar se o aviso requer autorização prévia, para seguir as regras institucionais definidas pela escola. & RF10 & Registra o enquadramento do aviso quanto à necessidade de autorização prévia conforme as normas da escola. & Indicação direciona o fluxo para validação ou dispensa conforme a regra informada; omissão do critério exibe alerta solicitando a definição do status. \\
+\hline
+Como respondente, quero avaliar a mensagem recebida do tutor, para analisar a pertinência da demanda. & RF11 & Permite ao respondente abrir a mensagem recebida em sua fila e iniciar a análise de pertinência. & Abertura da mensagem registra visualização e início da avaliação; mensagem cancelada pelo remetente exibe aviso de chamado encerrado. \\
+\hline
+Como respondente, quero responder diretamente ou devolver a mensagem para redistribuição, para garantir que o setor correto atenda o tutor. & RF12 & Define o desvio de atendimento direto ou devolução à triagem conforme a competência sobre a demanda. & Respondente competente abre a interface de resposta ao tutor; respondente não competente aciona devolução para retorno à triagem. \\
+\hline
+Como sistema, quero retornar a mensagem para a fila de distribuição geral caso o respondente não seja o correto, para reorganizar o fluxo. & RF13 & Reencaminha à triagem geral as mensagens devolvidas por incorreção de setor ou responsável. & Devolução recoloca a mensagem na triagem geral como pendente de redistribuição; indisponibilidade da triagem armazena em fila de segurança e alerta o administrador. \\
+\hline
+Como respondente, quero enviar a resposta estruturada para o tutor solicitante, para solucionar a demanda apresentada. & RF14 & Registra e entrega ao tutor a resposta oficial elaborada pelo respondente. & Resposta preenchida é gravada e disponibilizada ao tutor; tentativa de envio com texto em branco bloqueia a conclusão e exige o campo de resposta. \\
+\hline
+Como emissor, quero submeter o aviso para a etapa de solicitação de autorização, para que o avaliador analise o conteúdo quando exigido. & RF15 & Envia o aviso para a fila do avaliador quando a autorização prévia é necessária. & Submissão encaminha o item ao painel do avaliador; tentativa de submeter rascunho inconsistente ou corrompido cancela o envio e aponta inconsistências. \\
+\hline
+Como sistema, quero efetivar o envio e a publicação do aviso aprovado ou dispensado de autorização, para disseminar a informação. & RF16 & Publica o comunicado nos canais configurados e o torna acessível ao público selecionado. & Postagem aprovada ou dispensada publica nos canais selecionados e exibe aos destinatários; falha de conexão encaminha para fila de reenvio automático e alerta o suporte. \\
+\hline
+Como emissor, quero cancelar um aviso em elaboração ou inviabilizado, para interromper permanentemente o seu ciclo operacional. & RF17 & Encerra definitivamente o ciclo de um aviso ainda em rascunho ou indeferido. & Cancelamento de aviso em elaboração ou inviabilizado encerra o fluxo e arquiva o registro; tentativa sobre aviso já publicado informa restrição e exige retificação. \\
+\hline
+Como tutor, quero visualizar a devolutiva enviada pela escola, para acompanhar o resultado da minha solicitação. & RF18 & Permite ao tutor consultar a resposta oficial emitida para sua demanda. & Resposta enviada aparece na aba de mensagens do tutor; consulta antes do retorno exibe o chamado com status pendente de atendimento. \\
+\hline
+Como destinatário, quero consultar o aviso publicado para o meu grupo, para ter acesso às informações direcionadas ao meu interesse. & RF19 & Exibe no feed do destinatário os comunicados publicados para os grupos aos quais pertence. & Avisos do público do usuário aparecem no feed; avisos direcionados a outros grupos permanecem ocultos da sua visualização. \\
+\hline
+Como usuário da comunidade escolar, quero acessar a plataforma e receber notificações de forma ágil em dispositivos móveis, para acompanhar avisos e respostas mesmo em deslocamento ou rotina de trabalho. & RNF01 & Assegura navegação responsiva e entrega oportuna de notificações em telas móveis sem sobrecarga indevida. & Interface adapta-se a diferentes tamanhos de tela móvel e entrega notificações de novos avisos e respostas em tempo oportuno, evitando ruído excessivo. \\
+\hline
+Como gestor ou membro da comunidade escolar, quero que o acesso a dados, postagens e aprovações respeite estritamente meu perfil e vínculo institucional, para proteger informações e manter a governança do sistema. & RNF02 & Aplica segregação por perfil e vínculo (direção, coordenação, secretaria, professores, alunos e responsáveis/tutores) em consultas, postagens e aprovações. & Cada perfil acessa apenas dados, turmas, tutelados ou ações autorizadas, bloqueando consultas indevidas e postagens ou aprovações fora das permissões definidas. \\
+\hline
+Como membro da comunidade escolar, quero que os registros de avisos, autorizações, respostas e leituras permaneçam consistentes, íntegros e atualizados, para confiar nas informações e apoiar decisões. & RNF03 & Garante coerência de estados, integridade dos registros e atualização contínua ao longo do fluxo. & Transições de estado, contagens e registros de leitura/resposta mantêm-se íntegros e atualizados após operações e consultas simultâneas. \\
+\hline
+Como destinatário ou emissor, quero que os avisos sejam exibidos e direcionados conforme relevância, categoria, público e calendário escolar, para evitar sobrecarga e perda de prazos. & RNF04 & Condiciona a exibição e o direcionamento dos avisos ao público-alvo, à categorização e ao período do calendário escolar. & Avisos segmentados e datados são exibidos apenas para o público correspondente e dentro do período válido no calendário escolar. \\
+\hline
+Como usuário e responsável pelo tratamento de dados, quero que o sistema colete e armazene apenas os dados necessários à finalidade da comunicação e do acompanhamento escolar, para preservar a privacidade e reduzir excessos. & RNF05 & Limita campos de entrada e armazenamento ao estritamente necessário para avisos, consultas autorizadas e atendimento. & Todos os campos de formulários e entidades possuem finalidade justificada no escopo do sistema, sem coleta de dados supérfluos ou não pertinentes. \\
+\hline
+\end{longtable}
+
+\section{Cenários BDD}
+
+Os cenários BDD (\textit{Behavior-Driven Development}) especificam o comportamento verificável do sistema por meio da estrutura \textit{Dado}, \textit{Quando} e \textit{Então}, detalhando tanto o fluxo principal (sucesso) quanto os fluxos alternativos ou de exceção associados às histórias de usuário e aos requisitos funcionais e não funcionais da matriz. O Quadro~\ref{tab:cenarios-bdd} consolida os cenários de aceitação elaborados para cada item.
+
+\begin{longtable}{|p{1.6cm}|p{1.6cm}|p{3.6cm}|p{3.6cm}|p{4.0cm}|}
+\caption{Cenários BDD (Dado/Quando/Então) vinculados aos requisitos e histórias de usuário.} \label{tab:cenarios-bdd} \\
+\hline
+\textbf{ID do cenário} & \textbf{RF/ História} & \textbf{Dado} & \textbf{Quando} & \textbf{Então} \\
+\hline
+\endfirsthead
+\hline
+\textbf{ID do cenário} & \textbf{RF/ História} & \textbf{Dado} & \textbf{Quando} & \textbf{Então} \\
+\hline
+\endhead
+BDD01.1 & RF01 / HU01 & que o tutor está autenticado no sistema & ele preenche os campos obrigatórios da mensagem e aciona o botão de envio & a mensagem é registrada e encaminhada para a triagem da escola. \\
+\hline
+BDD01.2 & RF01 / HU01 & que o tutor está na tela de criação de mensagem & ele tenta enviar o formulário deixando campos obrigatórios em branco & o sistema exibe um alerta de validação e impede o envio até que sejam preenchidos. \\
+\hline
+BDD02.1 & RF02 / HU02 & que o emissor acessa a interface de criação de avisos & ele preenche o título, o texto do comunicado e salva o registro & o sistema armazena as informações com sucesso e disponibiliza o aviso para as etapas seguintes. \\
+\hline
+BDD02.2 & RF02 / HU02 & que o emissor está redigindo um aviso & ele clica no botão de cancelar a edição & o sistema descarta os dados não salvos e retorna à tela anterior. \\
+\hline
+BDD03.1 & RF03 / HU03 & que o emissor está configurando um aviso & ele seleciona turmas específicas ou perfis de destinatários e aplica a regra & o sistema vincula o público-alvo escolhido ao comunicado. \\
+\hline
+BDD03.2 & RF03 / HU03 & que o emissor tenta avançar sem selecionar nenhum grupo de destinatários & ele tenta salvar a configuração do público & o sistema exibe uma mensagem solicitando a seleção de ao menos um grupo-alvo. \\
+\hline
+BDD04.1 & RF04 / HU04 & que o emissor está definindo a distribuição de um aviso & ele seleciona canais específicos como WhatsApp ou painel de avisos e confirma & o sistema registra as preferências de entrega nos canais escolhidos. \\
+\hline
+BDD04.2 & RF04 / HU04 & que o emissor não seleciona um canal de comunicação disponível & ele tenta salvar a configuração de envio & o sistema emite um aviso informando a necessidade de informar os canais de comunicação. \\
+\hline
+BDD05.1 & RF05 / HU05 & que uma nova mensagem de tutor chegou ao sistema & o distribuidor analisa o teor e a encaminha para o respondente correspondente & a mensagem passa a constar na fila de atendimento do setor ou responsável designado. \\
+\hline
+BDD05.2 & RF05 / HU05 & que a mensagem recebida possui dados vagos que impedem a identificação do setor ou responsável pela resposta & o distribuidor tenta realizar o encaminhamento & o sistema permite que o distribuidor responda ao remetente diretamente informando a ocorrência. \\
+\hline
+BDD06.1 & RF06 / HU06 & que existe um aviso pendente aguardando autorização & o avaliador acessa seu painel e abre a solicitação & os detalhes do aviso e as opções de decisão (Aprovar ou Rejeitar) são exibidos. \\
+\hline
+BDD06.2 & RF06 / HU06 & que o avaliador tenta acessar uma solicitação que já foi avaliada e encerrada por outro usuário & ele abre o registro & o sistema informa que o item não está mais pendente de análise. \\
+\hline
+BDD07.1 & RF07 / HU07 & que o avaliador registrou uma decisão de autorização positiva (Sim) & o sistema processa a resposta & ele encaminha o aviso para a etapa de liberação e postagem. \\
+\hline
+BDD07.2 & RF07 / HU07 & que o avaliador registrou uma decisão negativa (Não) & o sistema processa a resposta & ele desvia o fluxo para o registro de inviabilidade e notificação do emissor. \\
+\hline
+BDD08.1 & RF08 / HU08 & que o avaliador rejeita um aviso informando a justificativa técnica & ele confirma a recusa & o sistema salva o status de inviabilidade e envia a notificação correspondente ao emissor. \\
+\hline
+BDD08.2 & RF08 / HU08 & que o avaliador tenta rejeitar um aviso sem preencher o campo de justificativa obrigatória & ele tenta concluir a recusa & o sistema bloqueia a ação e exige o preenchimento do motivo. \\
+\hline
+BDD09.1 & RF09 / HU09 & que o aviso foi devidamente autorizado pelo avaliador & o sistema atualiza o status do comunicado & ele envia um aviso formal de aprovação ao emissor para liberação da postagem. \\
+\hline
+BDD09.2 & RF09 / HU09 & que ocorre uma falha de comunicação na rede ao tentar emitir a aprovação & o sistema tenta notificar o emissor & ele gera um log de erro e permite re-tentar o envio da notificação. \\
+\hline
+BDD10.1 & RF10 / HU10 & que o emissor está finalizando a configuração do aviso & ele responde se o comunicado requer autorização com base nas normas da escola & o sistema direciona o fluxo para a validação ou dispensa a etapa conforme a regra informada. \\
+\hline
+BDD10.2 & RF10 / HU10 & que o emissor deixa de responder ao critério de autorização obrigatória & ele tenta avançar no cadastro & o sistema exibe um alerta solicitando a definição do status de autorização. \\
+\hline
+BDD11.1 & RF11 / HU11 & que uma mensagem foi encaminhada à fila do respondente & ele abre e lê o conteúdo da solicitação & o sistema registra que a mensagem foi visualizada e iniciada a avaliação de pertinência. \\
+\hline
+BDD11.2 & RF11 / HU11 & que o respondente tenta acessar uma mensagem que foi cancelada pelo remetente & ele clica no item & o sistema exibe uma mensagem de que o chamado foi encerrado. \\
+\hline
+BDD12.1 & RF12 / HU12 & que o respondente verifica que é o responsável pela demanda & ele seleciona a opção de atendimento direto & o sistema abre a interface de resposta ao tutor. \\
+\hline
+BDD12.2 & RF12 / HU12 & que o respondente verifica que a mensagem caiu no setor incorreto & ele seleciona a opção de devolução & o sistema envia a demanda de volta para a triagem. \\
+\hline
+BDD13.1 & RF13 / HU13 & que o respondente acionou a devolução por incorreção de setor ou de responsável & o sistema processa a ação & a mensagem retorna automaticamente para o painel de triagem geral com o status pendente de redistribuição. \\
+\hline
+BDD13.2 & RF13 / HU13 & que a triagem está temporariamente indisponível & o sistema tenta devolver a mensagem & ele armazena a solicitação em uma fila de segurança e notifica o administrador do sistema. \\
+\hline
+BDD14.1 & RF14 / HU14 & que o respondente preencheu o texto da resposta oficial & ele clica em enviar ao tutor & o sistema registra a resposta definitiva e a disponibiliza para o solicitante. \\
+\hline
+BDD14.2 & RF14 / HU14 & que o respondente tenta enviar uma resposta com o texto em branco & ele aciona o botão de envio & o sistema impede a conclusão e avisa que o campo de resposta é obrigatório. \\
+\hline
+BDD15.1 & RF15 / HU15 & que o aviso necessita de validação prévia & o emissor aciona o envio para autorização & o sistema encaminha o item para a fila do painel do avaliador. \\
+\hline
+BDD15.2 & RF15 / HU15 & que o emissor tenta solicitar autorização para um rascunho corrompido & ele clica no botão de submissão & o sistema cancela o envio e aponta inconsistências nos dados do aviso. \\
+\hline
+BDD16.1 & RF16 / HU16 & que um aviso foi aprovado pelo avaliador ou dispensado de autorização & o emissor confirma a postagem & o sistema publica o comunicado nos canais selecionados e o disponibiliza aos destinatários. \\
+\hline
+BDD16.2 & RF16 / HU16 & que ocorre uma falha de conexão com os canais de envio no momento da postagem & o sistema tenta publicar & ele armazena o aviso em uma fila de reenvio automático e alerta o suporte. \\
+\hline
+BDD17.1 & RF17 / HU17 & que o emissor decide não prosseguir com um aviso em rascunho ou recusado & ele aciona a opção de cancelamento do aviso & o sistema encerra o fluxo e arquiva o registro definitivamente. \\
+\hline
+BDD17.2 & RF17 / HU17 & que o emissor tenta cancelar um aviso que já foi totalmente publicado & ele clica em cancelar & o sistema exibe uma restrição informando que avisos publicados não podem ser cancelados diretamente, exigindo uma retificação. \\
+\hline
+BDD18.1 & RF18 / HU18 & que a escola respondeu à demanda do tutor & o tutor acessa seu perfil no sistema e abre a aba de mensagens & o sistema exibe a resposta oficial enviada pelo respondente. \\
+\hline
+BDD18.2 & RF18 / HU18 & que o tutor acessa o sistema antes de haver qualquer resposta da escola & ele consulta o histórico do chamado & o sistema exibe o status atual como pendente de atendimento. \\
+\hline
+BDD19.1 & RF19 / HU19 & que um aviso foi publicado para o público-alvo do qual o destinatário faz parte & o usuário entra com sua conta de destinatário no sistema & ele visualiza corretamente o comunicado postado em seu feed de avisos. \\
+\hline
+BDD19.2 & RF19 / HU19 & que o usuário pertence a um grupo que não foi selecionado como público-alvo do aviso & ele acessa o mural de comunicados & o sistema oculta aquele aviso específico de sua visualização. \\
+\hline
+BDD20.1 & RNF01 / HU20 & que um usuário autenticado acessa a aplicação por meio de um dispositivo móvel & ele navega pelo mural de avisos e recebe uma nova notificação & a interface ajusta-se adequadamente à tela móvel e exibe a notificação de forma oportuna. \\
+\hline
+BDD20.2 & RNF01 / HU20 & que o usuário acessa a aplicação em resolução reduzida de smartphone & ele abre formulários de criação de aviso ou resposta & todos os campos e botões permanecem legíveis e operáveis sem sobreposição de elementos. \\
+\hline
+BDD21.1 & RNF02 / HU21 & que um usuário autenticado possui perfil de professor vinculado apenas à turma A & ele consulta os dados acadêmicos disponíveis no sistema & o sistema exibe apenas os registros dos alunos da turma A, bloqueando o acesso às demais turmas. \\
+\hline
+BDD21.2 & RNF02 / HU21 & que um usuário autenticado possui perfil de aluno ou responsável/tutor & ele tenta acessar a funcionalidade de publicação ou aprovação de avisos & o sistema bloqueia a ação e nega o acesso por ausência de permissão do perfil. \\
+\hline
+BDD22.1 & RNF03 / HU22 & que um aviso passou por criação, aprovação, publicação e visualização por destinatários & o avaliador ou emissor consulta o histórico e o acompanhamento do comunicado & os status de moderação e os registros de entrega e leitura refletem fielmente as ações realizadas. \\
+\hline
+BDD22.2 & RNF03 / HU22 & que uma solicitação de tutor foi redistribuída e respondida pelo setor competente & o histórico do atendimento é consultado pelo tutor ou avaliador & o registro mantém a sequência íntegra e atualizada das movimentações e da resposta final. \\
+\hline
+BDD23.1 & RNF04 / HU23 & que um aviso foi categorizado e agendado conforme o calendário escolar para uma turma específica & um destinatário dessa turma acessa o sistema dentro do período vigente & o aviso é exibido com sua respectiva categoria durante o intervalo programado. \\
+\hline
+BDD23.2 & RNF04 / HU23 & que um aviso possui data de validade expirada no calendário escolar & um destinatário acessa o mural principal de avisos ativos & o sistema não exibe o comunicado expirado como aviso vigente, evitando ruído de informação. \\
+\hline
+BDD24.1 & RNF05 / HU24 & que um usuário preenche um formulário de cadastro de aviso ou de envio de mensagem & ele visualiza os campos solicitados pela interface & o sistema exige apenas os dados necessários à finalidade de comunicação, atendimento ou vínculo escolar. \\
+\hline
+BDD24.2 & RNF05 / HU24 & que o sistema armazena registros de comunicação e acompanhamento escolar & a estrutura de dados persistida é auditada quanto à finalidade & nenhum dado pessoal supérfluo ou estranho ao escopo da comunicação escolar é coletado ou armazenado. \\
+\hline
+\end{longtable}

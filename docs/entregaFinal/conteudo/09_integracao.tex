@@ -1,0 +1,41 @@
+\chapter{Integração e consistência dos artefatos}
+
+A coerência do projeto é mantida ao conectar cada problema de comunicação escolar ao processo correspondente (\textit{TO-BE}), aos requisitos (\texttt{RF}/\texttt{RNF}), às entidades e relacionamentos do modelo de dados, às telas prototipadas e aos casos de teste planejados.
+
+\begin{longtable}{|p{2.5cm}|p{2.3cm}|p{1.9cm}|p{2.5cm}|p{2.3cm}|p{2.1cm}|}
+\caption{Rastreabilidade e integração entre problema, processo, requisitos, dados, protótipos e testes.} \label{tab:integracao-artefatos} \\
+\hline
+\textbf{Problema / necessidade} & \textbf{Etapa BPMN} & \textbf{Requisito} & \textbf{Entidade(s) DER} & \textbf{Protótipo} & \textbf{Teste} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Problema / necessidade} & \textbf{Etapa BPMN} & \textbf{Requisito} & \textbf{Entidade(s) DER} & \textbf{Protótipo} & \textbf{Teste} \\
+\hline
+\endhead
+Envio estruturado de mensagens particulares pelos responsáveis & Registrar / enviar mensagem & RF01 & \texttt{PESSOA}, \texttt{RESPONSAVEL}, \texttt{PARENTESCO}, \texttt{ALUNO}, \texttt{MENSAGEM} & Tela de envio de mensagem particular & CT01, CT02 \\
+\hline
+Elaboração e cancelamento de avisos institucionais & Criar / editar aviso & RF02, RF17 & \texttt{FUNCIONARIO}, \texttt{PESSOA}, \texttt{AVISO} & Tela de criação de aviso & CT03, CT04, CT33, CT34 \\
+\hline
+Segmentação de público-alvo e escolha de canais de envio & Definir público e canais & RF03, RF04 & \texttt{AVISO}, \texttt{AVISO\_SEGMENTACAO}, \texttt{ENVIO}, \texttt{TURMA} & Tela de criação de aviso & CT05--CT08 \\
+\hline
+Triagem e direcionamento de mensagens recebidas & Triar e encaminhar mensagem & RF05 & \texttt{MENSAGEM}, \texttt{PESSOA}, \texttt{FUNCIONARIO}, \texttt{NIVEL\_ACESSO} & Tela de triagem de mensagens & CT09, CT10 \\
+\hline
+Autorização prévia, justificativa de recusa e notificação & Avaliar e autorizar aviso & RF06--RF10, RF15 & \texttt{AVISO}, \texttt{AUTORIZACAO\_AVISO}, \texttt{FUNCIONARIO}, \texttt{PESSOA} & Tela de avaliação de avisos & CT11--CT20, CT29, CT30 \\
+\hline
+Atendimento, devolução e resposta de mensagens & Analisar, devolver ou responder & RF11--RF14, RF18 & \texttt{MENSAGEM}, \texttt{RESPOSTA\_MENSAGEM}, \texttt{PESSOA}, \texttt{FUNCIONARIO} & Tela de resposta de mensagem & CT21--CT28, CT35, CT36 \\
+\hline
+Publicação e consulta segmentada no mural de avisos & Publicar e exibir no mural & RF16, RF19 & \texttt{AVISO}, \texttt{AVISO\_SEGMENTACAO}, \texttt{ENVIO}, \texttt{VISUALIZACAO}, \texttt{REACAO\_AVISO}, \texttt{COMENTARIO}, \texttt{PESSOA} & Mural de avisos & CT31, CT32, CT37, CT38 \\
+\hline
+Usabilidade móvel, permissões, auditoria, vigência e privacidade & Regras transversais do processo & RNF01--RNF05 & \texttt{PESSOA}, \texttt{NIVEL\_ACESSO}, \texttt{PARENTESCO}, \texttt{ALUNO\_TURMA}, \texttt{OFERTA\_ACADEMICA} & \texttt{Slide1.PNG} a \texttt{Slide7.PNG} & CT39--CT48 \\
+\hline
+\end{longtable}
+
+\section{Correções após revisões das entregas anteriores}
+
+As revisões entre as entregas anteriores correlacionam-se com os artefatos nos seguintes pontos:
+
+\begin{itemize}
+    \item As etapas de triagem, devolução, autorização prévia, recusa com justificativa e publicação foram padronizadas entre o fluxo \textit{TO-BE}, os requisitos funcionais e as entidades/atributos do MER/DER.
+    \item Há um refinamento das permissões por perfil e vínculo acadêmico/familiar (\texttt{NIVEL\_ACESSO}, \texttt{PARENTESCO}, \texttt{ALUNO\_TURMA}, \texttt{OFERTA\_ACADEMICA} e sinalizadores de permissão), evitando acessos indevidos a avisos ou dados escolares.
+    \item Há conferência dos fluxos e campos das telas com os cenários BDD e casos de teste (\texttt{CT01} a \texttt{CT48}), mantendo explícito o caráter planejado dos testes nesta fase de concepção.
+\end{itemize}

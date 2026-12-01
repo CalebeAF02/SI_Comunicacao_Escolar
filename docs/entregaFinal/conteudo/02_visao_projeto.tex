@@ -1,0 +1,85 @@
+\chapter{Visão geral do projeto}
+
+\section{Objetivos e resultados esperados}
+
+\subsection{Objetivo geral}
+Desenvolver um sistema de informação que centralize e facilite a comunicação entre a comunidade escolar, promovendo maior eficiência na troca de informações entre a direção, professores da instituição e os responsáveis e alunos, por meio da disponibilização de avisos, notas, frequências, declarações e canais de contato.
+
+\subsection{Objetivos específicos}
+\begin{enumerate}
+    \item Reduzir a perda e a dispersão de informações na comunicação entre a escola, os responsáveis e os alunos.
+    \item Disponibilizar uma plataforma centralizada e de fácil acesso para consulta de informações escolares e de desempenho dos alunos.
+    \item Promover um canal de comunicação para o envio de feedbacks, dúvidas e solicitações por parte dos responsáveis e alunos.
+\end{enumerate}
+
+Os objetivos buscam solucionar as principais dificuldades de comunicação e acesso às informações existentes no ambiente escolar, tornando a comunicação entre direção, professores, alunos e responsáveis mais organizada, ágil e eficiente.
+
+\subsection{Resultados e benefícios esperados}
+
+\textbf{Para os usuários:}
+\begin{itemize}
+    \item Acesso mais organizado, tempestivo e centralizado a avisos, atividades, eventos e informações acadêmicas (notas e frequências), reduzindo a fragmentação entre múltiplos canais.
+    \item Maior facilidade no acompanhamento da vida escolar dos alunos, inclusive para responsáveis com rotina de trabalho, favorecendo o engajamento das famílias e a redução da perda de prazos ou baixa participação em eventos.
+    \item Canal estruturado e documentado para responsáveis e tutores legais enviarem dúvidas, feedbacks e solicitações e receberem retornos de forma mais ágil e clara.
+\end{itemize}
+
+\textbf{Para a escola:}
+\begin{itemize}
+    \item Maior organização e controle no fluxo de divulgação e moderação/validação dos comunicados institucionais, reduzindo ruídos e perdas de informação.
+    \item Aumento da transparência institucional, fortalecimento da participação da comunidade escolar e apoio à gestão das atividades educacionais.
+    \item Maior agilidade no direcionamento e no tempo de resposta às solicitações encaminhadas à área administrativa/responsáveis competentes.
+\end{itemize}
+
+\section{Stakeholders e necessidades}
+
+A Tabela~\ref{tab:stakeholders} apresenta os stakeholders identificados no contexto de comunicação escolar, destacando o papel de cada um no cenário atual (AS-IS) e suas respectivas necessidades de informação.
+
+\begin{longtable}{|p{3.2cm}|p{5.2cm}|p{6.2cm}|}
+\caption{Papéis no processo atual (AS-IS) e necessidades de informação.} \label{tab:stakeholders} \\
+\hline
+\textbf{Stakeholder} & \textbf{Papel no processo} & \textbf{Necessidade de informação} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Stakeholder} & \textbf{Papel no processo} & \textbf{Necessidade de informação} \\
+\hline
+\endhead
+\textbf{Emissor do aviso} \newline \textit{(direção, coordenação, professor)} & Produz e divulga avisos e comunicados escolares por canais como quadros de avisos físicos, comunicados impressos/enviados em padronização, bilhetes, grupos de WhatsApp sem controle. & Necessidade de divulgar comunicados de forma estruturada e alcançar os destinatários corretos com segurança sobre o conteúdo e sua validação, evitando perdas no volume de mensagens ou alcance restrito ao ambiente físico. \textit{Ex.: comunicar suspensão de aulas em três salas apenas aos envolvidos.} \\
+\hline
+\textbf{Avaliador} \newline \textit{(direção, coordenação, secretaria)} & Acompanha e organiza a divulgação de comunicados e o encaminhamento de informações na rotina escolar, enfrentando falta de fluxo formal e centralizado. & Necessidade de filtrar, validar e direcionar adequadamente o que é comunicado na escola, reduzindo ruídos, bloqueando informações inadequadas ou inviáveis e tendo controle sobre a divulgação. \textit{Ex.: verificar se um comunicado atende às condições necessárias antes de circular.} \\
+\hline
+\textbf{Destinatários} \newline \textit{(tutor, comunidade escolar)} & Recebem comunicados e buscam acompanhar informações escolares por diferentes canais (WhatsApp, murais, quadros de avisos, bilhetes). & Necessidade de acessar informações relevantes no tempo adequado e de forma organizada, sem perder avisos importantes em meio a excesso de mensagens ou depender de presença física na escola. \textit{Ex.: receber comunicados do próprio interesse sem sobrecarga de avisos dispersos.} \\
+\hline
+\textbf{Tutor do aluno} & Acompanha a vida escolar do aluno e busca comunicar-se com a escola sobre questões particulares ou rotineiras. & Necessidade de contar com um canal claro e documentado para tratar de demandas particulares com a escola e obter retorno, evitando informações fragmentadas, ligações informais ou deslocamentos presenciais. \textit{Ex.: informar ausência do aluno por motivo familiar por meio registrado.} \\
+\hline
+\textbf{Respondente} \newline \textit{(direção, coordenação, professor)} & Lida com dúvidas, solicitações e demandas vindas da comunidade escolar no dia a dia, muitas vezes por canais dispersos. & Necessidade de identificar com clareza as demandas de sua competência, evitar encaminhamentos desordenados e dar retorno organizado e tempestivo aos solicitantes. \textit{Ex.: analisar uma solicitação recebida referente à sua atuação e emitir resposta adequada.} \\
+\hline
+\end{longtable}
+
+\section{Premissas, restrições e riscos}
+
+\subsection{Premissas e hipóteses}
+As seguintes premissas e hipóteses orientam a concepção inicial do projeto, devendo ser confirmadas junto ao contexto real da instituição escolar:
+\begin{itemize}
+    \item Assume-se como público-alvo da aplicação instituições de ensino básico, com foco na comunicação entre direção, coordenação, secretaria, professores, alunos e responsáveis.
+    \item Parte-se da premissa de que o sistema apoiará a interação, divulgação de informações, consulta de indicadores acadêmicos e troca de mensagens, sem substituir os processos pedagógicos e administrativos existentes na escola.
+    \item Assume-se, como hipótese de trabalho a ser verificada na organização, que as perdas, atrasos e incertezas de recebimento decorrem da dispersão entre múltiplos canais sem coordenação central, da falta de categorização por tipo e público-alvo, da ausência de fluxo formal de publicação/aprovação e da falta de acompanhamento de recebimento e leitura.
+    \item Considera-se como hipótese de modelagem que a obrigatoriedade de moderação prévia depende de diretrizes ou categorias definidas pela escola, ainda sujeitas a confirmação formal.
+\end{itemize}
+
+\subsection{Restrições e limitações}
+\begin{itemize}
+    \item O projeto não abrange sistemas administrativos e de gestão interna da escola (como controle financeiro, gestão de funcionários e fluxos de trabalho da secretaria).
+    \item As categorias de avisos que exigem aprovação prévia dependem de processos decisórios da direção ou conselho escolar. Diante da flexibilidade de regras institucionais, a modelagem inicial considera a possibilidade de moderação prévia para todos os avisos, com posterior refinamento das regras de negócio.
+    \item Como premissa de controle de acesso a ser validada com a instituição, o acesso aos dados e às ações do sistema segue a lógica por perfil: direção e coordenação acessam todos os dados; a secretaria acessa notas e frequência de todos os alunos; professores acessam somente dados de suas turmas; alunos acessam apenas os seus próprios dados; responsáveis e tutores legais acessam dados de seus tutelados; apenas funcionários da escola podem postar avisos; e somente direção, coordenação e secretaria podem aprovar avisos.
+    \item A operação do sistema depende do alinhamento ao calendário escolar, da tempestividade e da relevância dos avisos para evitar excesso de mensagens e garantir entrega oportuna aos destinatários, priorizando recursos voltados a dispositivos móveis para assegurar notificações eficientes e acesso ágil a comunidade escolar.
+\end{itemize}
+
+\subsection{Riscos identificados}
+\begin{itemize}
+    \item A ausência de definição prévia sobre categorias que exigem moderação, fluxos de aprovação e regras acadêmicas ou de vínculo pode exigir ajustes posteriores no modelo de dados e nas regras do sistema.
+    \item A publicação de avisos sem critério de relevância, tempestividade ou segmentação adequada por público-alvo pode gerar ruído, sobrecarga de notificações ou não alcançar os destinatários corretos.
+    \item Problemas de conectividade, indisponibilidade de canais de notificação ou ausência de confirmação de leitura podem comprometer o recebimento oportuno e a ciência dos comunicados.
+    \item Falhas na aplicação da segregação de acesso por perfil (direção, coordenação, secretaria, professores, alunos e responsáveis/tutores) podem expor informações restritas ou permitir ações indevidas de publicação e aprovação.
+    \item O não alinhamento ao calendário escolar ou dificuldades de desempenho e notificação em dispositivos móveis podem reduzir o engajamento da comunidade escolar e a efetividade do quadro de avisos.
+\end{itemize}

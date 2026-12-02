@@ -7,3 +7,5 @@
 ./build/entrega1.bat  // Para Gerar a Documentação de Entrega entrega1, a partir de um codigo latex 
 ./build/entrega2.bat  // Para Gerar a Documentação de Entrega entrega2, a partir de um codigo latex 
 ./build/entrega3.bat  // Para Gerar a Documentação de Entrega entrega3, a partir de um codigo latex 
+./build/entregaFinal.bat  // Para Gerar a Documentação de Entrega entrega3, a partir de um codigo latex 
+./build/Relatório_Individual_Calebe.bat

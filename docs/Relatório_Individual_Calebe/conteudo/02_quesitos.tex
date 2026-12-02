@@ -1,0 +1,51 @@
+\section{Análise Crítica Geral do Projeto}
+
+A partir dos artefatos produzidos pelo grupo ao longo do semestre, avalio os principais pontos fortes consolidados e as oportunidades de evolução do projeto, considerando seu escopo de concepção, prototipação de interfaces e estruturação do banco de dados:
+
+\subsection*{Pontos Positivos}
+\begin{itemize}
+    \item \textbf{Foco no problema antes da tecnologia:} O projeto partiu de uma dor real e bem delimitada da comunicação escolar (dispersão entre canais informais e falta de controle de leitura), mantendo um escopo objetivo e proporcional às necessidades da instituição.
+    \item \textbf{Rastreabilidade e integração entre artefatos:} Há uma linha clara de coerência conectando os atores e processos (AS-IS e TO-BE) aos 19 requisitos funcionais, 5 não funcionais, histórias de usuário, cenários BDD, wireframes e banco de dados.
+    \item \textbf{Visão sociotécnica e solidez na modelagem:} A solução articula papéis, regras institucionais e tecnologia, materializando-se em um modelo de dados normalizado de 21 entidades (MER, DER e MR) validado fisicamente por meio de \textit{scripts} SQL de criação, inserção e consulta.
+    \item \textbf{Trabalho colaborativo e evolução incremental:} A divisão equilibrada de tarefas aliada às revisões conjuntas permitiu amadurecer o projeto a cada entrega, incorporando melhorias de escopo e consistência documental até a versão final.
+\end{itemize}
+
+\subsection*{O que Deixou a Desejar (Oportunidades de Melhoria)}
+\begin{itemize}
+    \item \textbf{Pesquisa direta com usuários reais:} O diagnóstico e as regras de negócio foram estruturados a partir de um cenário escolar plausível; realizar entrevistas com gestores, professores e responsáveis permitiria calibrar ainda melhor as prioridades e exceções do dia a dia.
+    \item \textbf{Prototipação interativa e implementação completa:} O grupo avançou na construção dos sete \textit{wireframes} e na implementação física do banco de dados SQL, mas não desenvolveu o \textit{backend} ou um protótipo navegável para realizar testes de usabilidade e executar os 48 casos de teste planejados.
+    \item \textbf{Validação institucional de regras específicas:} Pontos como a definição exata de quais categorias de aviso exigem moderação prévia e a sincronização de dados acadêmicos com sistemas externos da secretaria dependem de alinhamento formal com uma escola real.
+    \item \textbf{Detalhamento operacional de segurança e métricas:} Embora o projeto contemple controle de acesso por perfil e minimização de dados (LGPD), políticas operacionais de retenção/descarte de registros ao fim do ano letivo e metas numéricas de desempenho para notificações poderiam ser mais detalhadas.
+\end{itemize}
+
+\section{Análise dos Quesitos Avaliativos (Tabela 1)}
+
+\subsection*{1. Problema, contexto e objetivos (1,0 pt)}
+O projeto delimita com clareza o problema da comunicação escolar fragmentada entre grupos de mensagens e murais físicos, que dificulta o acompanhamento da rotina escolar e a confirmação de ciência. Os objetivos geral e específicos respondem diretamente a essa lacuna ao centralizar avisos segmentados, consultas acadêmicas (notas e frequências) e um canal formal de atendimento, mantendo fora do escopo rotinas administrativas internas e pedagógicas. Como oportunidade futura, cabe validar com uma instituição real o nível de prioridade da integração acadêmica frente ao núcleo de comunicação.
+
+\subsection*{2. Visão sistêmica e sociotécnica (1,0 pt)}
+A solução é estruturada como um sistema sociotécnico aberto inserido no ambiente escolar, com fronteiras bem definidas em relação aos sistemas internos da secretaria. O projeto articula entradas (cadastros, vínculos, avisos e solicitações), processamento (regras de acesso, segmentação e moderação) e saídas (mural, notificações e respostas documentadas), integrando pessoas e processos formais aos dados e à tecnologia \textit{mobile-first}.
+
+\subsection*{3. Partes interessadas e necessidades (1,0 pt)}
+Foram mapeados os principais atores da comunidade escolar — direção, coordenação, secretaria, professores, alunos e responsáveis — organizados em cinco papéis funcionais: \textit{Emissor}, \textit{Avaliador}, \textit{Destinatários}, \textit{Tutor} e \textit{Respondente}. Para cada perfil, o documento identifica tanto as limitações atuais quanto suas necessidades específicas de informação, como a triagem de comunicados e o acompanhamento documentado de solicitações.
+
+\subsection*{4. Processos organizacionais (1,0 pt)}
+Os diagramas BPMN \textbf{AS-IS} e \textbf{TO-BE} demonstram com clareza a evolução do fluxo organizacional. Enquanto o AS-IS evidencia o retrabalho e a perda de informações nos canais informais, o TO-BE estabelece dois fluxos governados: a emissão de avisos com segmentação e aprovação condicional motivada, e o atendimento bidirecional de mensagens com triagem, resposta e possibilidade de devolução para redistribuição.
+
+\subsection*{5. Dados e informação (1,0 pt)}
+O documento diferencia dado bruto, informação contextualizada, conhecimento e decisão nos diferentes níveis da gestão escolar. Registros de envio e visualização transformam-se em indicadores de leitura por turma e perfil, apoiando decisões operacionais e táticas, como o reenvio direcionado de comunicados ou ajustes nos horários de divulgação.
+
+\subsection*{6. Requisitos do SI (1,5 pt)}
+Foram especificados \textbf{19 Requisitos Funcionais (RF01--RF19)} e \textbf{5 Requisitos Não Funcionais (RNF01--RNF05)}, todos rastreados às atividades do BPMN TO-BE e às necessidades dos stakeholders. O desdobramento em \textbf{24 Histórias de Usuário} e \textbf{48 Cenários BDD} garante clareza comportamental nos fluxos principais e de exceção, podendo ser complementado futuramente por metas quantitativas mais estritas de tempo de resposta para notificações.
+
+\subsection*{7. Modelagem conceitual (1,0 pt)}
+A modelagem de dados foi consolidada no \textbf{MER}, no \textbf{DER} (notação de Peter Chen) e traduzida para o \textbf{Modelo Relacional (MR)} com 21 entidades/tabelas normalizadas. A estrutura abrange usuários, perfis de acesso, vínculos escolares, oferta acadêmica, avisos, moderação e mensagens, tendo sua integridade referencial e regras de relacionamento comprovadas na prática por meio da criação e alimentação do banco em SQL.
+
+\subsection*{8. Prototipação e integração (1,0 pt)}
+Foram elaboradas sete telas de interface (\textit{wireframes}) seguindo uma abordagem \textit{mobile-first} e cobrindo as jornadas de acesso, criação e moderação de avisos, mural segmentado e envio, triagem e resposta de mensagens. A matriz de integração conecta cada tela aos requisitos, etapas BPMN, entidades de dados e casos de teste planejados, restando como próximo passo a evolução para um protótipo navegável.
+
+\subsection*{9. Privacidade, segurança e governança (0,75 pt)}
+Considerando o tratamento de dados pessoais de menores de idade, o projeto aplica o princípio da minimização de dados (RNF05) e restringe a visualização de informações por perfil e vínculo institucional (RNF02). A integridade é assegurada por chaves relacionais e registros auditáveis de moderação e histórico de atendimento (RNF03), enquanto políticas operacionais de retenção e descarte anual ficam indicadas para detalhamento na implantação.
+
+\subsection*{10. Integração, apresentação e qualidade final (0,75 pt)}
+A principal qualidade do trabalho está na coerência global e na rastreabilidade entre os artefatos produzidos ao longo das versões do \textit{Software Development Plan} (v1.0 a v3.0). A apresentação final reflete essa integração ao dividir os blocos de negócio, processos, requisitos, dados e protótipos de forma equilibrada entre os integrantes, mantendo transparência quanto ao que foi concebido, modelado e validado em banco de dados.

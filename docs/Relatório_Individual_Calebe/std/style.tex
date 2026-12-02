@@ -1,0 +1,58 @@
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{geometry}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+
+% Margens e espaçamentos
+\geometry{top=2.5cm, bottom=2.5cm, left=2.5cm, right=2.5cm}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+% Paleta institucional UnB
+\definecolor{unbAzul}{RGB}{0, 51, 102}
+\definecolor{unbVerde}{RGB}{0, 102, 51}
+
+% Cabeçalho e rodapé das páginas
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\small\textcolor{gray}{CIC0101 -- Sistemas de Informação (2026.2)}}
+\lhead{\small\textcolor{gray}{Relatório Individual -- Projeto Integrador}}
+\cfoot{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Formatação de seções e subseções
+\titleformat{\section}{\large\bfseries\color{unbAzul}}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{unbVerde}}{}{0em}{}
+
+% Comando personalizado para o cabeçalho inicial
+\newcommand{\cabecalhoRelatorio}[3]{
+    \begin{center}
+        {\large \textbf{Universidade de Brasília -- UnB}} \\
+        Departamento de Ciência da Computação (CIC) \\
+        CIC0101 -- Sistemas de Informação $\bullet$ Projeto Integrador $\bullet$ 2026.2 \\[0.6cm]
+        {\LARGE \textbf{\textcolor{unbAzul}{Relatório Individual de Projeto}}} \\[0.2cm]
+        {\large \textit{Sistema de Informação: Quadro Digital de Avisos}}
+    \end{center}
+
+    \vspace{0.2cm}
+    \hrule
+    \vspace{0.3cm}
+
+    \begin{tabular}{@{}ll@{}}
+        \textbf{Discente:} & #1 \\
+        \textbf{Matrícula:} & #2 \\
+        \textbf{Grupo:} & Grupo 1 (Calebe Alves, Leonardo Nehrer, Luan Silveira, Maira Silva) \\
+        \textbf{Data:} & #3
+    \end{tabular}
+
+    \vspace{0.3cm}
+    \hrule
+    \vspace{0.5cm}
+}

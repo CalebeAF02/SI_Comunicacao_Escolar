@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.11.17)  1 DEC 2026 11:44
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.11.17)  1 DEC 2026 22:14
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -937,7 +937,7 @@ Overfull \hbox (10.1658pt too wide) in alignment at lines 62--71
 
 [13] [14]) (conteudo/04_analise_processos.tex [15]
 Cap\'{\i }tulo 4.
-<../../assets/diagram_as_is.png, id=376, 939.51pt x 316.3017pt>
+<../../assets/diagram_as_is.png, id=371, 939.51pt x 316.3017pt>
 File: ../../assets/diagram_as_is.png Graphic file (type png)
 <use ../../assets/diagram_as_is.png>
 Package pdftex.def Info: ../../assets/diagram_as_is.png  used on input line 9.
@@ -1210,7 +1210,7 @@ Overfull \hbox (15.85669pt too wide) in alignment at lines 36--45
  []
 
 [17] [18]
-<../../assets/diagrama_processo_v3.png, id=398, 936.6192pt x 828.2142pt>
+<../../assets/diagrama_processo_v3.png, id=393, 936.6192pt x 828.2142pt>
 File: ../../assets/diagrama_processo_v3.png Graphic file (type png)
 <use ../../assets/diagrama_processo_v3.png>
 Package pdftex.def Info: ../../assets/diagrama_processo_v3.png  used on input line 53.
@@ -5074,7 +5074,7 @@ Overfull \hbox (10.16623pt too wide) in alignment at lines 19--62
 [39
 
 ] [40] [41] [42]
-<../../assets/der.png, id=516, 1081.79156pt x 515.67656pt>
+<../../assets/der.png, id=511, 1081.79156pt x 515.67656pt>
 File: ../../assets/der.png Graphic file (type png)
 <use ../../assets/der.png>
 Package pdftex.def Info: ../../assets/der.png  used on input line 102.
@@ -5090,7 +5090,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{figure.6.1}) h
                                                   \__shipout_drop_firstpage_...
 l.120 
        <../../assets/der.png (PNG copy)>]
-<../../assets/mr.png, id=531, 1111.15125pt x 416.757pt>
+<../../assets/mr.png, id=526, 1111.15125pt x 416.757pt>
 File: ../../assets/mr.png Graphic file (type png)
 <use ../../assets/mr.png>
 Package pdftex.def Info: ../../assets/mr.png  used on input line 123.
@@ -5539,18 +5539,18 @@ Overfull \hbox (4.47534pt too wide) in alignment at lines 27--42
  [] [] [] [] 
  []
 
-<../../assets/telas/Slide1.PNG, id=567, 406.51875pt x 722.7pt>
+<../../assets/telas/Slide1.PNG, id=562, 406.51875pt x 722.7pt>
 File: ../../assets/telas/Slide1.PNG Graphic file (type png)
 <use ../../assets/telas/Slide1.PNG>
 Package pdftex.def Info: ../../assets/telas/Slide1.PNG  used on input line 46.
 (pdftex.def)             Requested size: 138.3634pt x 245.97836pt.
 [50]
-<../../assets/telas/Slide2.PNG, id=580, 406.51875pt x 722.7pt>
+<../../assets/telas/Slide2.PNG, id=575, 406.51875pt x 722.7pt>
 File: ../../assets/telas/Slide2.PNG Graphic file (type png)
 <use ../../assets/telas/Slide2.PNG>
 Package pdftex.def Info: ../../assets/telas/Slide2.PNG  used on input line 53.
 (pdftex.def)             Requested size: 138.3634pt x 245.97836pt.
-<../../assets/telas/Slide3.PNG, id=581, 406.51875pt x 722.7pt>
+<../../assets/telas/Slide3.PNG, id=576, 406.51875pt x 722.7pt>
 File: ../../assets/telas/Slide3.PNG Graphic file (type png)
 <use ../../assets/telas/Slide3.PNG>
 Package pdftex.def Info: ../../assets/telas/Slide3.PNG  used on input line 60.
@@ -5566,12 +5566,12 @@ pdfTeX warning (ext4): destination with the same identifier (name{figure.7.2}) h
                                                   \__shipout_drop_firstpage_...
 l.64 
       <../../assets/telas/Slide1.PNG> <../../assets/telas/Slide2.PNG>]
-<../../assets/telas/Slide4.PNG, id=588, 406.51875pt x 722.7pt>
+<../../assets/telas/Slide4.PNG, id=583, 406.51875pt x 722.7pt>
 File: ../../assets/telas/Slide4.PNG Graphic file (type png)
 <use ../../assets/telas/Slide4.PNG>
 Package pdftex.def Info: ../../assets/telas/Slide4.PNG  used on input line 67.
 (pdftex.def)             Requested size: 138.3634pt x 245.97836pt.
-<../../assets/telas/Slide5.PNG, id=589, 406.51875pt x 722.7pt>
+<../../assets/telas/Slide5.PNG, id=584, 406.51875pt x 722.7pt>
 File: ../../assets/telas/Slide5.PNG Graphic file (type png)
 <use ../../assets/telas/Slide5.PNG>
 Package pdftex.def Info: ../../assets/telas/Slide5.PNG  used on input line 74.
@@ -5587,12 +5587,12 @@ pdfTeX warning (ext4): destination with the same identifier (name{figure.7.4}) h
                                                   \__shipout_drop_firstpage_...
 l.78 
       <../../assets/telas/Slide3.PNG> <../../assets/telas/Slide4.PNG>]
-<../../assets/telas/Slide6.PNG, id=596, 406.51875pt x 722.7pt>
+<../../assets/telas/Slide6.PNG, id=591, 406.51875pt x 722.7pt>
 File: ../../assets/telas/Slide6.PNG Graphic file (type png)
 <use ../../assets/telas/Slide6.PNG>
 Package pdftex.def Info: ../../assets/telas/Slide6.PNG  used on input line 81.
 (pdftex.def)             Requested size: 138.3634pt x 245.97836pt.
-<../../assets/telas/Slide7.PNG, id=597, 406.51875pt x 722.7pt>
+<../../assets/telas/Slide7.PNG, id=592, 406.51875pt x 722.7pt>
 File: ../../assets/telas/Slide7.PNG Graphic file (type png)
 <use ../../assets/telas/Slide7.PNG>
 Package pdftex.def Info: ../../assets/telas/Slide7.PNG  used on input line 88.
@@ -7768,20 +7768,20 @@ LaTeX2e <2026-11-01>
 L3 programming layer <2026-09-09>
  ***********
 Package rerunfilecheck Info: File `entregaFinal.out' has not changed.
-(rerunfilecheck)             Checksum: 5542480158A1FE0460DBDE89A69C466E;11593.
+(rerunfilecheck)             Checksum: 1D64690640BB198B8DE89CE475A6B8D0;11386.
  ) 
 Here is how much of TeX's memory you used:
- 12439 strings out of 467310
- 203927 string characters out of 5402813
- 748215 words of memory out of 5000000
- 41500 multiletter control sequences out of 15000+600000
+ 12438 strings out of 467310
+ 203911 string characters out of 5402813
+ 748210 words of memory out of 5000000
+ 41499 multiletter control sequences out of 15000+600000
  641783 words of font info for 71 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  79i,8n,82p,1245b,630s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcti1200.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0800.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1200.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1200.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx2488.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1440.pk> <C:\Users\luans\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1728.pk><C:/Users/luans/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/luans/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb>
-Output written on entregaFinal.pdf (73 pages, 1497658 bytes).
+Output written on entregaFinal.pdf (73 pages, 1497027 bytes).
 PDF statistics:
- 1328 PDF objects out of 1440 (max. 8388607)
+ 1324 PDF objects out of 1440 (max. 8388607)
  166 named destinations out of 1000 (max. 500000)
- 512 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 504 words of extra memory for PDF output out of 10000 (max. 10000000)
 

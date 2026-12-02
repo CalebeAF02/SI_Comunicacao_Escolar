@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1796136296.04174 "c:/Users/luans/OneDrive/Documentos/Aulas/UnB/Disciplinas/2026_2 SI/SI_Comunicacao_Escolar/docs/entregaFinal/entregaFinal.tex" "entregaFinal.pdf" "entregaFinal" 1796136307.67317 0
+["pdflatex"] 1796174041.52162 "c:/Users/luans/OneDrive/Documentos/Aulas/UnB/Disciplinas/2026_2 SI/SI_Comunicacao_Escolar/docs/entregaFinal/entregaFinal.tex" "entregaFinal.pdf" "entregaFinal" 1796174050.68333 0
   "../../assets/der.png" 1795736615 147210 2b28431a856a6ed7c8a5409550216189 ""
   "../../assets/diagram_as_is.png" 1795301663 244725 2e3bedbdc52c44cf734c47ffd4dd11c3 ""
   "../../assets/diagrama_processo_v3.png" 1793537932 626850 8f83d3891928496c456703ff13a816ff ""
@@ -116,7 +116,7 @@
   "C:/Users/luans/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "C:/Users/luans/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "c:/Users/luans/OneDrive/Documentos/Aulas/UnB/Disciplinas/2026_2 SI/SI_Comunicacao_Escolar/docs/entregaFinal/entregaFinal.tex" 1796091885 750 92a0d620b89cf244de61fb13ab1c07cf ""
-  "conteudo/00_capa.tex" 1796134804 581 030496a82e5686a674da006a1e8ae281 ""
+  "conteudo/00_capa.tex" 1796174039 581 78373215142d2f9c99f794776f9b22b4 ""
   "conteudo/01_introducao.tex" 1796134593 5239 83f7b00940f1acc2c3c0e35c2dde3c11 ""
   "conteudo/02_visao_projeto.tex" 1796134654 9579 707dcf47b9f24e49247106add04ed79f ""
   "conteudo/03_contexto_organizacional.tex" 1796134537 11706 e099ec98d078fdbc02a76287978fcba4 ""
@@ -129,11 +129,11 @@
   "conteudo/10_responsabilidades.tex" 1796090823 6603 4132549ca00ee8ee4ab4882c93d7662c ""
   "conteudo/11_consideracoes_finais.tex" 1796090908 1403 e988a5b2ebe9b8e8c48075ecfdf6b90c ""
   "conteudo/12_bibliografia.tex" 1796090941 1022 58307ee82590ee3abb825627b456882f ""
-  "conteudo/13_anexos.tex" 1796133997 897 e5099190f4d5880553dd634576a6c4bf ""
-  "entregaFinal.aux" 1796136305 18529 b5a474fdf21631d6137dad5cea7e48a6 "pdflatex"
-  "entregaFinal.out" 1796136305 11593 5542480158a1fe0460dbde89a69c466e "pdflatex"
+  "conteudo/13_anexos.tex" 1796173933 898 7db5cf2b781d216005147c87be075c36 ""
+  "entregaFinal.aux" 1796174048 18396 d1b381bbe54f76ef0937d42ef7d52dc1 "pdflatex"
+  "entregaFinal.out" 1796174048 11386 1d64690640bb198b8de89ce475a6b8d0 "pdflatex"
   "entregaFinal.tex" 1796091885 750 92a0d620b89cf244de61fb13ab1c07cf ""
-  "entregaFinal.toc" 1796136305 5254 b3ec7e29f09b1d07bbacd99a820b39e7 "pdflatex"
+  "entregaFinal.toc" 1796174048 5162 4b1a5cbcdb504e085e28a6fb2e0f5980 "pdflatex"
   "std/macros.tex" 1796091147 0 d41d8cd98f00b204e9800998ecf8427e ""
   "std/packages.tex" 1796091528 325 83c644bfbf739a0f988b2e08dc0c134c ""
   "std/style.tex" 1796091158 0 d41d8cd98f00b204e9800998ecf8427e ""
